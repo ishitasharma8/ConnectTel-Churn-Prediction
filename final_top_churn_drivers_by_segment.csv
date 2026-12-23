@@ -1,0 +1,29 @@
+segment_column,segment_value,feature,business_domain,direction,segment_churn_rate,absolute_effect,driver_strength
+base_plan_category,Postpaid Gold,service_rating_last_6m,Other,Lower among churners,0.312104034678226,0.1870443183267043,Very small separation
+base_plan_category,Postpaid Platinum,network_issues_3m,Service / QoS,Higher among churners,0.3050397877984085,0.2030342862541267,Small separation
+base_plan_category,Postpaid Silver,nps_score,Other,Lower among churners,0.3207674183776506,0.2339240808063499,Small separation
+base_plan_category,Prepaid Mini,nps_score,Other,Lower among churners,0.4583095916429249,0.2104464702470108,Small separation
+base_plan_category,Prepaid Regular,service_rating_last_6m,Other,Lower among churners,0.4483152484294688,0.2014537700881243,Small separation
+base_plan_category,Prepaid Unlimited,received_competitor_offer_flag,Engagement,Higher among churners,0.4768703597944032,0.2680877434553462,Small separation
+connection_type,4G,total_charges,Billing & Payment,Lower among churners,0.4106087234382489,0.2047794018266834,Small separation
+connection_type,5G,total_charges,Billing & Payment,Lower among churners,0.4157003865120618,0.2079368113426455,Small separation
+connection_type,Fiber Home Broadband,total_charges,Billing & Payment,Lower among churners,0.4213697529624423,0.240649910977051,Small separation
+contract_type,1 Year,nps_score,Other,Lower among churners,0.312063344201211,0.2247397800393889,Small separation
+contract_type,2 Year,network_issues_3m,Service / QoS,Higher among churners,0.2331536388140161,0.2377544956245635,Small separation
+contract_type,Month-to-Month,num_complaints_3m,Complaint / Service,Higher among churners,0.3281760732185661,0.1967456306603478,Very small separation
+contract_type,No Contract,nps_score,Other,Lower among churners,0.4570254537153293,0.1993314575421618,Very small separation
+gender,Female,total_charges,Billing & Payment,Lower among churners,0.4137531068765534,0.223959187065438,Small separation
+gender,Male,total_charges,Billing & Payment,Lower among churners,0.4175041876046901,0.2005774318487907,Small separation
+gender,Other,num_complaints_12m,Complaint / Service,Higher among churners,0.3818181818181818,0.2592074940969239,Small separation
+is_family_plan,0,total_charges,Billing & Payment,Lower among churners,0.4143861143648173,0.2049142720683889,Small separation
+is_family_plan,1,total_charges,Billing & Payment,Lower among churners,0.4139594724991959,0.2356100739947711,Small separation
+plan_type,Postpaid,nps_score,Other,Lower among churners,0.3141214228403316,0.1841500460829361,Very small separation
+plan_type,Prepaid,nps_score,Other,Lower among churners,0.4570254537153293,0.1993314575421618,Very small separation
+region_circle,East,total_charges,Billing & Payment,Lower among churners,0.4159021406727828,0.2155615931284254,Small separation
+region_circle,Metro,nps_score,Other,Lower among churners,0.4216891755694416,0.2125257414144348,Small separation
+region_circle,North,total_charges,Billing & Payment,Lower among churners,0.4097951914514692,0.2579956748913037,Small separation
+region_circle,South,received_competitor_offer_flag,Engagement,Higher among churners,0.4096989966555184,0.2015515270567136,Small separation
+region_circle,West,total_charges,Billing & Payment,Lower among churners,0.4155465949820788,0.2150889150088426,Small separation
+segment_value,High,received_competitor_offer_flag,Engagement,Higher among churners,0.3113238692637834,0.1625489752686038,Very small separation
+segment_value,Low,nps_score,Other,Lower among churners,0.4524045423367121,0.2142018974403695,Small separation
+segment_value,Medium,received_competitor_offer_flag,Engagement,Higher among churners,0.3929943502824858,0.2042307950657281,Small separation

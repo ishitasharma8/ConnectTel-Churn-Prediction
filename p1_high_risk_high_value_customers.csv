@@ -1,0 +1,693 @@
+customer_id,churn_probability,risk_class,high_churn_risk,arpu,arpu_percentile,value_class,high_value_customer,retention_priority,priority_level,retention_queue_rank,segment_value,monthly_charges,plan_type,contract_type,probability_rank,probability_percentile,p1_queue_rank
+117827,0.8079458290517143,High Risk,1,711.2,0.837,High Value,1,P1 - High Risk + High Value,1,1,Medium,674.64,Prepaid,No Contract,3,0.9996,1
+117713,0.7891232070493853,High Risk,1,661.5,0.8062,High Value,1,P1 - High Risk + High Value,1,2,Medium,561.21,Prepaid,No Contract,6,0.999,2
+122711,0.7818425931768244,High Risk,1,724.01,0.8428,High Value,1,P1 - High Risk + High Value,1,3,Medium,722.93,Prepaid,No Contract,8,0.9986,3
+120914,0.7412390501523891,High Risk,1,638.58,0.7884,High Value,1,P1 - High Risk + High Value,1,4,Medium,638.58,Prepaid,No Contract,29,0.9944,4
+122656,0.7287645351160174,High Risk,1,687.91,0.8236,High Value,1,P1 - High Risk + High Value,1,5,Medium,687.15,Prepaid,No Contract,43,0.9916,5
+118024,0.7238004142733985,High Risk,1,618.72,0.7694,High Value,1,P1 - High Risk + High Value,1,6,Medium,508.16,Prepaid,No Contract,52,0.9898,6
+101426,0.7211855107859243,High Risk,1,676.71,0.8158,High Value,1,P1 - High Risk + High Value,1,7,Medium,675.97,Prepaid,No Contract,58,0.9886,7
+107226,0.718701594215829,High Risk,1,640.37,0.7904,High Value,1,P1 - High Risk + High Value,1,8,Medium,635.08,Prepaid,No Contract,64,0.9874,8
+100772,0.7142478077635847,High Risk,1,598.72,0.7508,High Value,1,P1 - High Risk + High Value,1,9,Medium,598.72,Prepaid,No Contract,69,0.9864,9
+110232,0.7091207845875745,High Risk,1,635.57,0.7858,High Value,1,P1 - High Risk + High Value,1,10,Medium,618.61,Prepaid,No Contract,76,0.985,10
+123982,0.7081319902200006,High Risk,1,669.66,0.812,High Value,1,P1 - High Risk + High Value,1,11,Medium,663.66,Prepaid,No Contract,79,0.9844,11
+124731,0.7070964512609029,High Risk,1,732.09,0.8474,High Value,1,P1 - High Risk + High Value,1,12,Medium,715.16,Postpaid,1 Year,81,0.984,12
+106868,0.6996344207177175,High Risk,1,637.94,0.7872,High Value,1,P1 - High Risk + High Value,1,13,Medium,623.04,Prepaid,No Contract,95,0.9812,13
+112039,0.6975311450327153,High Risk,1,611.33,0.7626,High Value,1,P1 - High Risk + High Value,1,14,Medium,611.33,Prepaid,No Contract,103,0.9796,14
+123928,0.6880772243721653,High Risk,1,683.96,0.8212,High Value,1,P1 - High Risk + High Value,1,15,Medium,630.82,Prepaid,No Contract,127,0.9748,15
+117896,0.687216223666049,High Risk,1,618.65,0.7692,High Value,1,P1 - High Risk + High Value,1,16,Medium,618.14,Prepaid,No Contract,132,0.9738,16
+100480,0.679479340954101,High Risk,1,681.93,0.8194,High Value,1,P1 - High Risk + High Value,1,17,Medium,674.23,Prepaid,No Contract,148,0.9706,17
+119457,0.6773972695982524,High Risk,1,614.58,0.765,High Value,1,P1 - High Risk + High Value,1,18,Medium,612.51,Prepaid,No Contract,155,0.9692,18
+103113,0.6726431358113526,High Risk,1,607.0,0.7586,High Value,1,P1 - High Risk + High Value,1,19,Medium,598.0,Prepaid,No Contract,171,0.966,19
+105356,0.6661013019181311,High Risk,1,625.07,0.7758,High Value,1,P1 - High Risk + High Value,1,20,Medium,622.94,Prepaid,No Contract,189,0.9624,20
+108458,0.6612690907112,High Risk,1,801.87,0.8834,High Value,1,P1 - High Risk + High Value,1,21,High,785.78,Postpaid,1 Year,202,0.9598,21
+117808,0.6606488557530061,High Risk,1,642.7,0.7922,High Value,1,P1 - High Risk + High Value,1,22,Medium,642.36,Prepaid,No Contract,203,0.9596,22
+109469,0.6601267265423292,High Risk,1,622.34,0.7732,High Value,1,P1 - High Risk + High Value,1,23,Medium,622.34,Prepaid,No Contract,207,0.9588,23
+112764,0.6594967045594602,High Risk,1,640.98,0.7908,High Value,1,P1 - High Risk + High Value,1,24,Medium,638.87,Postpaid,Month-to-Month,208,0.9586,24
+113593,0.6580659459679081,High Risk,1,626.11,0.7768,High Value,1,P1 - High Risk + High Value,1,25,Medium,626.11,Prepaid,No Contract,216,0.957,25
+122346,0.6567053519630104,High Risk,1,639.88,0.7898,High Value,1,P1 - High Risk + High Value,1,26,Medium,625.24,Prepaid,No Contract,220,0.9562,26
+120002,0.6539924399087975,High Risk,1,645.64,0.7958,High Value,1,P1 - High Risk + High Value,1,27,Medium,632.92,Prepaid,No Contract,228,0.9546,27
+118309,0.6528700249345967,High Risk,1,648.63,0.7982,High Value,1,P1 - High Risk + High Value,1,28,Medium,648.34,Prepaid,No Contract,234,0.9534,28
+121411,0.650845779108348,High Risk,1,684.47,0.8218,High Value,1,P1 - High Risk + High Value,1,29,Medium,651.61,Prepaid,No Contract,237,0.9528,29
+115408,0.646116347994656,High Risk,1,639.69,0.7892,High Value,1,P1 - High Risk + High Value,1,30,Medium,639.09,Prepaid,No Contract,254,0.9494,30
+111116,0.6457650727511609,High Risk,1,616.74,0.7672,High Value,1,P1 - High Risk + High Value,1,31,Medium,611.92,Prepaid,No Contract,256,0.949,31
+106664,0.6451116113956814,High Risk,1,614.68,0.7654,High Value,1,P1 - High Risk + High Value,1,32,Medium,614.68,Prepaid,No Contract,259,0.9484,32
+108788,0.645030315036343,High Risk,1,654.64,0.8014,High Value,1,P1 - High Risk + High Value,1,33,Medium,654.64,Prepaid,No Contract,260,0.9482,33
+120760,0.643197803897406,High Risk,1,666.23,0.809,High Value,1,P1 - High Risk + High Value,1,34,Medium,665.95,Prepaid,No Contract,268,0.9466,34
+121535,0.6427374984868127,High Risk,1,695.15,0.8272,High Value,1,P1 - High Risk + High Value,1,35,Medium,688.32,Prepaid,No Contract,270,0.9462,35
+120333,0.6423062891120678,High Risk,1,612.37,0.7634,High Value,1,P1 - High Risk + High Value,1,36,Medium,603.64,Prepaid,No Contract,272,0.9458,36
+113712,0.6420542142344134,High Risk,1,1094.26,0.9502,High Value,1,P1 - High Risk + High Value,1,37,High,1072.72,Postpaid,2 Year,274,0.9454,37
+123537,0.6395599993617973,High Risk,1,627.34,0.7788,High Value,1,P1 - High Risk + High Value,1,38,Medium,627.34,Prepaid,No Contract,285,0.9432,38
+104833,0.6384566867598379,High Risk,1,707.26,0.8344,High Value,1,P1 - High Risk + High Value,1,39,Medium,707.26,Prepaid,No Contract,288,0.9426,39
+106490,0.6383671268139877,High Risk,1,720.99,0.8406,High Value,1,P1 - High Risk + High Value,1,40,Medium,708.01,Prepaid,No Contract,290,0.9422,40
+114474,0.6350716289181038,High Risk,1,651.72,0.8,High Value,1,P1 - High Risk + High Value,1,41,Medium,651.7,Prepaid,No Contract,307,0.9388,41
+100244,0.6330222715541731,High Risk,1,600.3,0.7516,High Value,1,P1 - High Risk + High Value,1,42,Medium,582.42,Prepaid,No Contract,320,0.9362,42
+120184,0.6318590492199168,High Risk,1,608.7,0.7612,High Value,1,P1 - High Risk + High Value,1,43,Medium,515.5,Prepaid,No Contract,328,0.9346,43
+124208,0.6299039933899181,High Risk,1,618.77,0.7696,High Value,1,P1 - High Risk + High Value,1,44,Medium,617.74,Prepaid,No Contract,335,0.9332,44
+103772,0.6278778195968437,High Risk,1,637.4,0.7868,High Value,1,P1 - High Risk + High Value,1,45,Medium,634.61,Prepaid,No Contract,349,0.9304,45
+114036,0.6274549449872934,High Risk,1,678.31,0.8172,High Value,1,P1 - High Risk + High Value,1,46,Medium,678.06,Prepaid,No Contract,354,0.9294,46
+116082,0.6230532636919747,High Risk,1,794.05,0.8796,High Value,1,P1 - High Risk + High Value,1,47,Medium,791.8,Postpaid,1 Year,381,0.924,47
+105805,0.6194846346074583,High Risk,1,709.02,0.8356,High Value,1,P1 - High Risk + High Value,1,48,Medium,695.72,Prepaid,No Contract,400,0.9202,48
+116117,0.6186713090731066,High Risk,1,654.27,0.8012,High Value,1,P1 - High Risk + High Value,1,49,Medium,654.27,Prepaid,No Contract,405,0.9192,49
+110493,0.6178283082327851,High Risk,1,644.64,0.794,High Value,1,P1 - High Risk + High Value,1,50,Medium,577.32,Postpaid,Month-to-Month,408,0.9186,50
+108429,0.614996325688099,High Risk,1,616.59,0.767,High Value,1,P1 - High Risk + High Value,1,51,Medium,613.58,Prepaid,No Contract,424,0.9154,51
+119661,0.6139865538586676,High Risk,1,634.84,0.7848,High Value,1,P1 - High Risk + High Value,1,52,Medium,634.63,Prepaid,No Contract,430,0.9142,52
+104651,0.6137154729035125,High Risk,1,639.73,0.7894,High Value,1,P1 - High Risk + High Value,1,53,Medium,639.73,Prepaid,No Contract,431,0.914,53
+121080,0.6130486727534311,High Risk,1,632.89,0.7836,High Value,1,P1 - High Risk + High Value,1,54,Medium,632.89,Prepaid,No Contract,437,0.9128,54
+100038,0.613029286301839,High Risk,1,669.65,0.8118,High Value,1,P1 - High Risk + High Value,1,55,Medium,655.74,Prepaid,No Contract,438,0.9126,55
+106241,0.6117816518454403,High Risk,1,630.06,0.7812,High Value,1,P1 - High Risk + High Value,1,56,Medium,629.47,Prepaid,No Contract,447,0.9108,56
+104090,0.6117431878673003,High Risk,1,623.95,0.7742,High Value,1,P1 - High Risk + High Value,1,57,Medium,623.72,Prepaid,No Contract,448,0.9106,57
+123689,0.6115608194745881,High Risk,1,765.91,0.8636,High Value,1,P1 - High Risk + High Value,1,58,Medium,761.36,Prepaid,No Contract,451,0.91,58
+114477,0.6081965558856547,High Risk,1,644.97,0.7946,High Value,1,P1 - High Risk + High Value,1,59,Medium,643.84,Prepaid,No Contract,469,0.9064,59
+100268,0.6051428995515378,High Risk,1,642.15,0.7916,High Value,1,P1 - High Risk + High Value,1,60,Medium,632.9,Prepaid,No Contract,486,0.903,60
+107408,0.6030445444324337,High Risk,1,603.8,0.7548,High Value,1,P1 - High Risk + High Value,1,61,Medium,603.55,Prepaid,No Contract,497,0.9008,61
+117587,0.5999169637145323,High Risk,1,631.08,0.7824,High Value,1,P1 - High Risk + High Value,1,62,Medium,624.2,Prepaid,No Contract,525,0.8952,62
+101339,0.597401875209112,High Risk,1,848.86,0.907,High Value,1,P1 - High Risk + High Value,1,63,High,839.6,Postpaid,Month-to-Month,539,0.8924,63
+110564,0.5973313070287403,High Risk,1,624.28,0.775,High Value,1,P1 - High Risk + High Value,1,64,Medium,621.62,Prepaid,No Contract,541,0.892,64
+114342,0.596851776645875,High Risk,1,646.21,0.7966,High Value,1,P1 - High Risk + High Value,1,65,Medium,630.96,Prepaid,No Contract,543,0.8916,65
+100032,0.5966417781369654,High Risk,1,627.09,0.7782,High Value,1,P1 - High Risk + High Value,1,66,Medium,626.36,Prepaid,No Contract,545,0.8912,66
+118999,0.5956552010595992,High Risk,1,785.64,0.8746,High Value,1,P1 - High Risk + High Value,1,67,Medium,783.49,Postpaid,Month-to-Month,553,0.8896,67
+119209,0.592386853041274,High Risk,1,608.72,0.7614,High Value,1,P1 - High Risk + High Value,1,68,Medium,607.83,Prepaid,No Contract,571,0.886,68
+106235,0.5917532897021804,High Risk,1,742.92,0.8524,High Value,1,P1 - High Risk + High Value,1,69,Medium,739.6,Postpaid,Month-to-Month,574,0.8854,69
+110616,0.5912256955191397,High Risk,1,642.51,0.792,High Value,1,P1 - High Risk + High Value,1,70,Medium,638.59,Prepaid,No Contract,578,0.8846,70
+108930,0.5896011142130275,High Risk,1,662.63,0.8072,High Value,1,P1 - High Risk + High Value,1,71,Medium,661.19,Prepaid,No Contract,586,0.883,71
+106349,0.5882635704068243,High Risk,1,607.53,0.7592,High Value,1,P1 - High Risk + High Value,1,72,Medium,599.53,Prepaid,No Contract,599,0.8804,72
+111090,0.5873507257059715,High Risk,1,624.24,0.7748,High Value,1,P1 - High Risk + High Value,1,73,Medium,622.89,Prepaid,No Contract,606,0.879,73
+102591,0.5873308788863546,High Risk,1,722.05,0.8414,High Value,1,P1 - High Risk + High Value,1,74,Medium,721.44,Prepaid,No Contract,607,0.8788,74
+103925,0.585572468011363,High Risk,1,598.82,0.751,High Value,1,P1 - High Risk + High Value,1,75,Medium,572.59,Prepaid,No Contract,613,0.8776,75
+119890,0.5846599253052059,High Risk,1,635.55,0.7856,High Value,1,P1 - High Risk + High Value,1,76,Medium,630.43,Prepaid,No Contract,615,0.8772,76
+120049,0.5827418212001337,High Risk,1,621.71,0.772,High Value,1,P1 - High Risk + High Value,1,77,Medium,620.55,Prepaid,No Contract,623,0.8756,77
+123690,0.5823927242340536,High Risk,1,626.16,0.777,High Value,1,P1 - High Risk + High Value,1,78,Medium,622.53,Prepaid,No Contract,625,0.8752,78
+106774,0.5809791283119827,High Risk,1,603.69,0.7544,High Value,1,P1 - High Risk + High Value,1,79,Medium,603.19,Prepaid,No Contract,630,0.8742,79
+119224,0.5802078416436208,High Risk,1,682.81,0.8202,High Value,1,P1 - High Risk + High Value,1,80,Medium,681.56,Prepaid,No Contract,639,0.8724,80
+108990,0.5789560729728475,High Risk,1,742.04,0.8518,High Value,1,P1 - High Risk + High Value,1,81,Medium,738.73,Postpaid,Month-to-Month,649,0.8704,81
+112480,0.578324361695892,High Risk,1,614.13,0.7648,High Value,1,P1 - High Risk + High Value,1,82,Medium,613.26,Prepaid,No Contract,654,0.8694,82
+117191,0.5780927815968718,High Risk,1,701.43,0.8302,High Value,1,P1 - High Risk + High Value,1,83,Medium,694.24,Prepaid,No Contract,655,0.8692,83
+110040,0.5771699138462303,High Risk,1,617.14,0.7678,High Value,1,P1 - High Risk + High Value,1,84,Medium,616.99,Prepaid,No Contract,662,0.8678,84
+106621,0.5766482538247573,High Risk,1,920.31,0.932,High Value,1,P1 - High Risk + High Value,1,85,High,920.31,Postpaid,Month-to-Month,667,0.8668,85
+110283,0.5756718271538012,High Risk,1,603.83,0.755,High Value,1,P1 - High Risk + High Value,1,86,Medium,602.94,Prepaid,No Contract,670,0.8662,86
+102767,0.5747904955325415,High Risk,1,898.42,0.9258,High Value,1,P1 - High Risk + High Value,1,87,High,884.28,Postpaid,Month-to-Month,675,0.8652,87
+100202,0.5746056127001905,High Risk,1,664.38,0.808,High Value,1,P1 - High Risk + High Value,1,88,Medium,662.47,Prepaid,No Contract,677,0.8648,88
+107527,0.5737805176797754,High Risk,1,610.23,0.762,High Value,1,P1 - High Risk + High Value,1,89,Medium,587.27,Prepaid,No Contract,686,0.863,89
+121992,0.5737357414307193,High Risk,1,606.28,0.7578,High Value,1,P1 - High Risk + High Value,1,90,Medium,605.92,Prepaid,No Contract,689,0.8624,90
+107354,0.5711095982947906,High Risk,1,637.05,0.7864,High Value,1,P1 - High Risk + High Value,1,91,Medium,629.18,Prepaid,No Contract,706,0.859,91
+118458,0.5683439871907499,High Risk,1,1179.15,0.9644,High Value,1,P1 - High Risk + High Value,1,92,High,1098.39,Postpaid,Month-to-Month,723,0.8556,92
+103011,0.5660898073319007,High Risk,1,682.03,0.8196,High Value,1,P1 - High Risk + High Value,1,93,Medium,673.19,Prepaid,No Contract,745,0.8512,93
+104229,0.5648179279610055,High Risk,1,639.44,0.7888,High Value,1,P1 - High Risk + High Value,1,94,Medium,638.68,Prepaid,No Contract,753,0.8496,94
+120219,0.5642747890737748,High Risk,1,677.37,0.8166,High Value,1,P1 - High Risk + High Value,1,95,Medium,667.14,Prepaid,No Contract,758,0.8486,95
+113210,0.5642257198986004,High Risk,1,610.43,0.7622,High Value,1,P1 - High Risk + High Value,1,96,Medium,607.63,Prepaid,No Contract,760,0.8482,96
+102547,0.5613869885091227,High Risk,1,633.53,0.7844,High Value,1,P1 - High Risk + High Value,1,97,Medium,633.46,Prepaid,No Contract,777,0.8448,97
+109259,0.5601846168521859,High Risk,1,606.22,0.7574,High Value,1,P1 - High Risk + High Value,1,98,Medium,605.81,Prepaid,No Contract,784,0.8434,98
+111968,0.5589861000800797,High Risk,1,638.53,0.7881,High Value,1,P1 - High Risk + High Value,1,99,Medium,638.53,Prepaid,No Contract,794,0.8414,99
+119474,0.558782666366852,High Risk,1,699.36,0.8288,High Value,1,P1 - High Risk + High Value,1,100,Medium,698.31,Prepaid,No Contract,796,0.841,100
+108209,0.5566868900578449,High Risk,1,677.76,0.817,High Value,1,P1 - High Risk + High Value,1,101,Medium,676.93,Prepaid,No Contract,815,0.8372,101
+110524,0.5553285685315388,High Risk,1,1303.86,0.988,High Value,1,P1 - High Risk + High Value,1,102,High,1303.13,Postpaid,Month-to-Month,823,0.8356,102
+121453,0.5544029063828144,High Risk,1,715.96,0.839,High Value,1,P1 - High Risk + High Value,1,103,Medium,714.8,Postpaid,Month-to-Month,833,0.8336,103
+119955,0.5528044514176619,High Risk,1,603.75,0.7546,High Value,1,P1 - High Risk + High Value,1,104,Medium,594.29,Prepaid,No Contract,844,0.8314,104
+117803,0.5518954290629873,High Risk,1,735.46,0.8482,High Value,1,P1 - High Risk + High Value,1,105,Medium,734.57,Prepaid,No Contract,850,0.8302,105
+114061,0.5493906644278821,High Risk,1,645.89,0.7962,High Value,1,P1 - High Risk + High Value,1,106,Medium,643.66,Prepaid,No Contract,867,0.8268,106
+100879,0.5485403201313858,High Risk,1,631.61,0.783,High Value,1,P1 - High Risk + High Value,1,107,Medium,631.23,Prepaid,No Contract,872,0.8258,107
+113992,0.5472167500151985,High Risk,1,622.99,0.7738,High Value,1,P1 - High Risk + High Value,1,108,Medium,622.99,Prepaid,No Contract,881,0.824,108
+106421,0.547015417989561,High Risk,1,672.92,0.8138,High Value,1,P1 - High Risk + High Value,1,109,Medium,672.18,Prepaid,No Contract,884,0.8234,109
+120742,0.5449367926169867,High Risk,1,649.31,0.7988,High Value,1,P1 - High Risk + High Value,1,110,Medium,647.8,Prepaid,No Contract,899,0.8204,110
+118972,0.5444364989651341,High Risk,1,827.4,0.8964,High Value,1,P1 - High Risk + High Value,1,111,High,826.98,Postpaid,Month-to-Month,903,0.8196,111
+113415,0.5441312886294428,High Risk,1,648.65,0.7984,High Value,1,P1 - High Risk + High Value,1,112,Medium,644.59,Prepaid,No Contract,908,0.8186,112
+123513,0.5430519828101436,High Risk,1,682.83,0.8205,High Value,1,P1 - High Risk + High Value,1,113,Medium,682.55,Postpaid,Month-to-Month,917,0.8168,113
+113019,0.5428126201423995,High Risk,1,629.52,0.7804,High Value,1,P1 - High Risk + High Value,1,114,Medium,628.77,Prepaid,No Contract,919,0.8164,114
+117890,0.5426973026649998,High Risk,1,826.25,0.8952,High Value,1,P1 - High Risk + High Value,1,115,High,823.9,Postpaid,1 Year,920,0.8162,115
+112408,0.5409190578619963,High Risk,1,768.7,0.865,High Value,1,P1 - High Risk + High Value,1,116,Medium,754.99,Prepaid,No Contract,931,0.814,116
+107627,0.5397364877954943,High Risk,1,1152.15,0.9584,High Value,1,P1 - High Risk + High Value,1,117,High,1152.15,Postpaid,1 Year,940,0.8122,117
+120753,0.5378350820431537,High Risk,1,621.42,0.7718,High Value,1,P1 - High Risk + High Value,1,118,Medium,620.26,Prepaid,No Contract,956,0.809,118
+104846,0.5374176864145259,High Risk,1,805.47,0.885,High Value,1,P1 - High Risk + High Value,1,119,High,802.11,Postpaid,Month-to-Month,961,0.808,119
+123819,0.5367188209264824,High Risk,1,616.93,0.7674,High Value,1,P1 - High Risk + High Value,1,120,Medium,616.83,Prepaid,No Contract,966,0.807,120
+100948,0.5340775007329863,High Risk,1,674.1,0.8144,High Value,1,P1 - High Risk + High Value,1,121,Medium,672.58,Prepaid,No Contract,986,0.803,121
+114925,0.5331182313113129,High Risk,1,637.98,0.7874,High Value,1,P1 - High Risk + High Value,1,122,Medium,634.96,Prepaid,No Contract,999,0.8004,122
+120475,0.5305564516432606,High Risk,1,739.64,0.8508,High Value,1,P1 - High Risk + High Value,1,123,Medium,730.41,Postpaid,Month-to-Month,1013,0.7976,123
+107710,0.530400095223249,High Risk,1,621.85,0.7724,High Value,1,P1 - High Risk + High Value,1,124,Medium,621.53,Prepaid,No Contract,1014,0.7974,124
+120776,0.5299181598594871,High Risk,1,900.94,0.9268,High Value,1,P1 - High Risk + High Value,1,125,High,899.01,Postpaid,Month-to-Month,1018,0.7966,125
+100001,0.5293821476895191,High Risk,1,688.54,0.8242,High Value,1,P1 - High Risk + High Value,1,126,Medium,683.24,Prepaid,No Contract,1025,0.7952,126
+109104,0.5264410867314513,High Risk,1,860.35,0.913,High Value,1,P1 - High Risk + High Value,1,127,High,851.49,Postpaid,Month-to-Month,1048,0.7906,127
+109509,0.523023230494964,High Risk,1,916.9,0.9306,High Value,1,P1 - High Risk + High Value,1,128,High,853.09,Postpaid,Month-to-Month,1074,0.7854,128
+107208,0.5226951407899645,High Risk,1,718.47,0.8396,High Value,1,P1 - High Risk + High Value,1,129,Medium,668.27,Prepaid,No Contract,1079,0.7844,129
+122339,0.5216653257820989,High Risk,1,661.54,0.8064,High Value,1,P1 - High Risk + High Value,1,130,Medium,660.4,Prepaid,No Contract,1090,0.7822,130
+123135,0.5201377496676629,High Risk,1,1123.04,0.9538,High Value,1,P1 - High Risk + High Value,1,131,High,1117.8,Postpaid,Month-to-Month,1105,0.7792,131
+111752,0.5200235925535746,High Risk,1,600.71,0.7518,High Value,1,P1 - High Risk + High Value,1,132,Medium,599.48,Prepaid,No Contract,1106,0.779,132
+119272,0.5198121706727091,High Risk,1,643.72,0.7934,High Value,1,P1 - High Risk + High Value,1,133,Medium,640.98,Prepaid,No Contract,1109,0.7784,133
+122963,0.518988796563359,High Risk,1,1101.15,0.9508,High Value,1,P1 - High Risk + High Value,1,134,High,1101.15,Postpaid,Month-to-Month,1117,0.7768,134
+112609,0.5181243002025699,High Risk,1,620.51,0.7706,High Value,1,P1 - High Risk + High Value,1,135,Medium,619.25,Prepaid,No Contract,1125,0.7752,135
+115049,0.5170932529999438,High Risk,1,652.84,0.8004,High Value,1,P1 - High Risk + High Value,1,136,Medium,652.27,Prepaid,No Contract,1138,0.7726,136
+117241,0.5156026012409715,High Risk,1,680.63,0.8184,High Value,1,P1 - High Risk + High Value,1,137,Medium,678.57,Prepaid,No Contract,1148,0.7706,137
+123828,0.5154618765424612,High Risk,1,602.44,0.753,High Value,1,P1 - High Risk + High Value,1,138,Medium,601.34,Prepaid,No Contract,1150,0.7702,138
+109208,0.5152095913753468,High Risk,1,674.6,0.815,High Value,1,P1 - High Risk + High Value,1,139,Medium,674.0,Prepaid,No Contract,1153,0.7696,139
+114491,0.5150220375901513,High Risk,1,1186.56,0.9674,High Value,1,P1 - High Risk + High Value,1,140,High,1186.44,Postpaid,Month-to-Month,1156,0.769,140
+105046,0.5145641323348282,High Risk,1,600.98,0.7524,High Value,1,P1 - High Risk + High Value,1,141,Medium,592.43,Prepaid,No Contract,1165,0.7672,141
+115547,0.5135179155381377,High Risk,1,600.76,0.752,High Value,1,P1 - High Risk + High Value,1,142,Medium,596.75,Prepaid,No Contract,1175,0.7652,142
+122116,0.5096506200385014,High Risk,1,775.31,0.8688,High Value,1,P1 - High Risk + High Value,1,143,Medium,738.84,Postpaid,1 Year,1212,0.7578,143
+123402,0.5091062910433433,High Risk,1,656.68,0.803,High Value,1,P1 - High Risk + High Value,1,144,Medium,650.81,Postpaid,Month-to-Month,1216,0.757,144
+121612,0.5083891175859294,High Risk,1,668.16,0.8106,High Value,1,P1 - High Risk + High Value,1,145,Medium,658.5,Prepaid,No Contract,1229,0.7544,145
+107720,0.508354473511311,High Risk,1,626.5,0.778,High Value,1,P1 - High Risk + High Value,1,146,Medium,624.07,Prepaid,No Contract,1230,0.7542,146
+106550,0.5079762244015374,High Risk,1,605.11,0.756,High Value,1,P1 - High Risk + High Value,1,147,Medium,604.01,Prepaid,No Contract,1236,0.753,147
+119732,0.5060974958978098,High Risk,1,724.05,0.8433,High Value,1,P1 - High Risk + High Value,1,148,Medium,722.77,Postpaid,Month-to-Month,1255,0.7492,148
+111776,0.504234386468073,High Risk,1,720.36,0.8402,High Value,1,P1 - High Risk + High Value,1,149,Medium,684.43,Postpaid,Month-to-Month,1273,0.7456,149
+107285,0.5030214979578399,High Risk,1,714.52,0.8386,High Value,1,P1 - High Risk + High Value,1,150,Medium,711.81,Prepaid,No Contract,1285,0.7432,150
+109948,0.5020409276760189,High Risk,1,744.0,0.853,High Value,1,P1 - High Risk + High Value,1,151,Medium,743.56,Postpaid,Month-to-Month,1293,0.7416,151
+122993,0.5019202543882852,High Risk,1,751.32,0.8574,High Value,1,P1 - High Risk + High Value,1,152,Medium,744.06,Postpaid,Month-to-Month,1295,0.7412,152
+102190,0.5012447685270041,High Risk,1,758.5,0.8596,High Value,1,P1 - High Risk + High Value,1,153,Medium,757.8,Postpaid,Month-to-Month,1303,0.7396,153
+110902,0.5011705116110547,High Risk,1,645.74,0.796,High Value,1,P1 - High Risk + High Value,1,154,Medium,634.69,Prepaid,No Contract,1304,0.7394,154
+110595,0.5005792859203154,High Risk,1,847.6,0.9062,High Value,1,P1 - High Risk + High Value,1,155,High,837.66,Postpaid,1 Year,1306,0.739,155
+110586,0.5003885972550799,High Risk,1,636.28,0.786,High Value,1,P1 - High Risk + High Value,1,156,Medium,635.81,Prepaid,No Contract,1307,0.7388,156
+101919,0.5000794348560303,High Risk,1,683.91,0.821,High Value,1,P1 - High Risk + High Value,1,157,Medium,683.91,Postpaid,1 Year,1309,0.7384,157
+102621,0.4986931821992419,High Risk,1,675.49,0.8152,High Value,1,P1 - High Risk + High Value,1,158,Medium,673.6,Prepaid,No Contract,1319,0.7364,158
+123619,0.4984148887837095,High Risk,1,606.24,0.7576,High Value,1,P1 - High Risk + High Value,1,159,Medium,606.24,Prepaid,No Contract,1326,0.735,159
+108197,0.4979470835354756,High Risk,1,751.8,0.8576,High Value,1,P1 - High Risk + High Value,1,160,Medium,751.8,Prepaid,No Contract,1332,0.7338,160
+101595,0.4977568540654996,High Risk,1,790.9,0.8778,High Value,1,P1 - High Risk + High Value,1,161,Medium,790.35,Prepaid,No Contract,1334,0.7334,161
+106366,0.4976145397806156,High Risk,1,630.4,0.7816,High Value,1,P1 - High Risk + High Value,1,162,Medium,628.63,Prepaid,No Contract,1336,0.733,162
+123571,0.4970004718323931,High Risk,1,604.99,0.7558,High Value,1,P1 - High Risk + High Value,1,163,Medium,604.53,Prepaid,No Contract,1344,0.7314,163
+102528,0.4969208015137033,High Risk,1,598.25,0.7502,High Value,1,P1 - High Risk + High Value,1,164,Medium,597.34,Prepaid,No Contract,1346,0.731,164
+108499,0.4968663788759389,High Risk,1,658.72,0.8038,High Value,1,P1 - High Risk + High Value,1,165,Medium,657.73,Prepaid,No Contract,1347,0.7308,165
+112095,0.496016709910607,High Risk,1,642.49,0.7918,High Value,1,P1 - High Risk + High Value,1,166,Medium,642.13,Prepaid,No Contract,1356,0.729,166
+114905,0.4954285234883599,High Risk,1,722.44,0.8416,High Value,1,P1 - High Risk + High Value,1,167,Medium,721.45,Prepaid,No Contract,1365,0.7272,167
+104551,0.4950297002983443,High Risk,1,851.78,0.9082,High Value,1,P1 - High Risk + High Value,1,168,High,801.24,Postpaid,Month-to-Month,1370,0.7262,168
+110533,0.4949548934734185,High Risk,1,823.31,0.8944,High Value,1,P1 - High Risk + High Value,1,169,High,823.03,Postpaid,Month-to-Month,1374,0.7254,169
+100584,0.4942217416195069,High Risk,1,629.54,0.7806,High Value,1,P1 - High Risk + High Value,1,170,Medium,627.7,Prepaid,No Contract,1379,0.7244,170
+108273,0.4934724480962279,High Risk,1,751.11,0.857,High Value,1,P1 - High Risk + High Value,1,171,Medium,734.95,Postpaid,1 Year,1385,0.7232,171
+100257,0.4930511363882196,High Risk,1,666.67,0.81,High Value,1,P1 - High Risk + High Value,1,172,Medium,665.85,Prepaid,No Contract,1388,0.7226,172
+121157,0.4929782812352247,High Risk,1,669.2,0.8112,High Value,1,P1 - High Risk + High Value,1,173,Medium,668.53,Postpaid,Month-to-Month,1389,0.7224,173
+124760,0.4928087750815836,High Risk,1,795.97,0.8802,High Value,1,P1 - High Risk + High Value,1,174,Medium,794.45,Postpaid,Month-to-Month,1392,0.7218,174
+107165,0.4920145957842701,High Risk,1,608.32,0.7606,High Value,1,P1 - High Risk + High Value,1,175,Medium,512.99,Postpaid,Month-to-Month,1395,0.7212,175
+122100,0.4913470584865226,High Risk,1,756.59,0.8586,High Value,1,P1 - High Risk + High Value,1,176,Medium,730.14,Postpaid,Month-to-Month,1398,0.7206,176
+111641,0.4908165585266336,High Risk,1,797.85,0.8816,High Value,1,P1 - High Risk + High Value,1,177,Medium,775.68,Postpaid,Month-to-Month,1405,0.7192,177
+119316,0.4902478905304025,High Risk,1,677.15,0.8164,High Value,1,P1 - High Risk + High Value,1,178,Medium,677.15,Prepaid,No Contract,1413,0.7176,178
+117980,0.4889303367023217,High Risk,1,696.2,0.8276,High Value,1,P1 - High Risk + High Value,1,179,Medium,694.96,Prepaid,No Contract,1421,0.716,179
+110367,0.4879765601601599,High Risk,1,659.08,0.804,High Value,1,P1 - High Risk + High Value,1,180,Medium,658.7,Prepaid,No Contract,1433,0.7136,180
+114831,0.4870254817082444,High Risk,1,902.81,0.9272,High Value,1,P1 - High Risk + High Value,1,181,High,899.83,Postpaid,1 Year,1439,0.7124,181
+123141,0.4865852245135828,High Risk,1,644.35,0.7938,High Value,1,P1 - High Risk + High Value,1,182,Medium,641.81,Prepaid,No Contract,1445,0.7112,182
+101729,0.4857431105697863,High Risk,1,630.57,0.7818,High Value,1,P1 - High Risk + High Value,1,183,Medium,579.29,Postpaid,1 Year,1455,0.7092,183
+108579,0.485554316795337,High Risk,1,645.16,0.7948,High Value,1,P1 - High Risk + High Value,1,184,Medium,641.69,Prepaid,No Contract,1460,0.7082,184
+113256,0.4844734626988658,High Risk,1,621.95,0.7726,High Value,1,P1 - High Risk + High Value,1,185,Medium,620.92,Prepaid,No Contract,1466,0.707,185
+115407,0.4841542684605535,High Risk,1,668.82,0.811,High Value,1,P1 - High Risk + High Value,1,186,Medium,668.35,Prepaid,No Contract,1470,0.7062,186
+110735,0.4841292039653275,High Risk,1,606.87,0.7584,High Value,1,P1 - High Risk + High Value,1,187,Medium,606.51,Prepaid,No Contract,1472,0.7058,187
+123150,0.484030444498558,High Risk,1,625.85,0.7766,High Value,1,P1 - High Risk + High Value,1,188,Medium,625.85,Prepaid,No Contract,1473,0.7056,188
+102274,0.4840100615166959,High Risk,1,806.17,0.8856,High Value,1,P1 - High Risk + High Value,1,189,High,752.56,Postpaid,1 Year,1474,0.7054,189
+123542,0.4837619370477389,High Risk,1,643.7,0.7932,High Value,1,P1 - High Risk + High Value,1,190,Medium,643.48,Prepaid,No Contract,1476,0.705,190
+114917,0.4836524354242114,High Risk,1,617.53,0.7686,High Value,1,P1 - High Risk + High Value,1,191,Medium,616.96,Prepaid,No Contract,1477,0.7048,191
+122845,0.4832452857083935,High Risk,1,672.31,0.8136,High Value,1,P1 - High Risk + High Value,1,192,Medium,588.59,Postpaid,1 Year,1480,0.7042,192
+121224,0.4822338316196816,High Risk,1,605.39,0.7566,High Value,1,P1 - High Risk + High Value,1,193,Medium,601.8,Prepaid,No Contract,1488,0.7026,193
+116676,0.4818672256008754,High Risk,1,703.11,0.8312,High Value,1,P1 - High Risk + High Value,1,194,Medium,702.93,Postpaid,1 Year,1492,0.7018,194
+124152,0.4813827219941846,High Risk,1,790.0,0.8774,High Value,1,P1 - High Risk + High Value,1,195,Medium,764.94,Postpaid,Month-to-Month,1499,0.7004,195
+121684,0.4812436597920866,High Risk,1,606.77,0.758,High Value,1,P1 - High Risk + High Value,1,196,Medium,606.58,Prepaid,No Contract,1500,0.7002,196
+105583,0.4806679886416702,High Risk,1,624.63,0.7754,High Value,1,P1 - High Risk + High Value,1,197,Medium,623.49,Prepaid,No Contract,1507,0.6988,197
+118578,0.479112808730487,High Risk,1,607.69,0.7596,High Value,1,P1 - High Risk + High Value,1,198,Medium,604.56,Prepaid,No Contract,1519,0.6964,198
+102601,0.4774493590033609,High Risk,1,622.97,0.7736,High Value,1,P1 - High Risk + High Value,1,199,Medium,622.55,Prepaid,No Contract,1540,0.6922,199
+103825,0.4768305889856586,High Risk,1,1460.9,0.999,High Value,1,P1 - High Risk + High Value,1,200,High,1459.09,Postpaid,Month-to-Month,1548,0.6906,200
+120120,0.4746951924178499,High Risk,1,635.31,0.7852,High Value,1,P1 - High Risk + High Value,1,201,Medium,633.17,Prepaid,No Contract,1568,0.6866,201
+105925,0.4744958705104908,High Risk,1,601.57,0.7526,High Value,1,P1 - High Risk + High Value,1,202,Medium,600.31,Prepaid,No Contract,1572,0.6858,202
+105899,0.4722574253762522,High Risk,1,778.85,0.871,High Value,1,P1 - High Risk + High Value,1,203,Medium,778.46,Postpaid,Month-to-Month,1590,0.6822,203
+114456,0.4715318285864775,High Risk,1,1122.05,0.9536,High Value,1,P1 - High Risk + High Value,1,204,High,1102.42,Postpaid,1 Year,1596,0.681,204
+112205,0.4713839167416626,High Risk,1,904.76,0.9282,High Value,1,P1 - High Risk + High Value,1,205,High,904.54,Postpaid,Month-to-Month,1600,0.6802,205
+108961,0.4712648540393158,High Risk,1,919.11,0.9316,High Value,1,P1 - High Risk + High Value,1,206,High,918.34,Postpaid,Month-to-Month,1602,0.6798,206
+106047,0.4701844268080918,High Risk,1,643.2,0.7928,High Value,1,P1 - High Risk + High Value,1,207,Medium,641.82,Prepaid,No Contract,1612,0.6778,207
+106028,0.4701378325520268,High Risk,1,676.33,0.8156,High Value,1,P1 - High Risk + High Value,1,208,Medium,675.11,Prepaid,No Contract,1613,0.6776,208
+101294,0.4684720720126175,High Risk,1,652.27,0.8002,High Value,1,P1 - High Risk + High Value,1,209,Medium,651.22,Prepaid,No Contract,1626,0.675,209
+123221,0.4683170057218719,High Risk,1,923.47,0.933,High Value,1,P1 - High Risk + High Value,1,210,High,922.48,Postpaid,1 Year,1630,0.6742,210
+107717,0.4681527419133832,High Risk,1,628.02,0.7792,High Value,1,P1 - High Risk + High Value,1,211,Medium,627.67,Prepaid,No Contract,1631,0.674,211
+100746,0.4679013945802407,High Risk,1,661.88,0.8066,High Value,1,P1 - High Risk + High Value,1,212,Medium,656.06,Prepaid,No Contract,1636,0.673,212
+112537,0.4665997067819768,High Risk,1,680.51,0.8182,High Value,1,P1 - High Risk + High Value,1,213,Medium,679.51,Postpaid,2 Year,1648,0.6706,213
+118123,0.4658786623336067,High Risk,1,660.21,0.805,High Value,1,P1 - High Risk + High Value,1,214,Medium,659.34,Prepaid,No Contract,1658,0.6686,214
+101606,0.464771577892413,High Risk,1,664.51,0.8082,High Value,1,P1 - High Risk + High Value,1,215,Medium,664.51,Prepaid,No Contract,1670,0.6662,215
+106831,0.4646961320964058,High Risk,1,654.67,0.8016,High Value,1,P1 - High Risk + High Value,1,216,Medium,652.05,Prepaid,No Contract,1672,0.6658,216
+110640,0.4626926130081735,High Risk,1,626.21,0.7772,High Value,1,P1 - High Risk + High Value,1,217,Medium,626.19,Prepaid,No Contract,1690,0.6622,217
+104052,0.4618887178145708,High Risk,1,703.82,0.8318,High Value,1,P1 - High Risk + High Value,1,218,Medium,700.37,Postpaid,1 Year,1695,0.6612,218
+109852,0.4611160298766131,High Risk,1,783.97,0.8736,High Value,1,P1 - High Risk + High Value,1,219,Medium,780.94,Postpaid,Month-to-Month,1706,0.659,219
+105389,0.4601583817705573,High Risk,1,808.89,0.8866,High Value,1,P1 - High Risk + High Value,1,220,High,760.12,Postpaid,2 Year,1713,0.6576,220
+116272,0.4596255151472469,High Risk,1,626.29,0.7774,High Value,1,P1 - High Risk + High Value,1,221,Medium,597.39,Postpaid,Month-to-Month,1721,0.656,221
+102412,0.458278601799972,High Risk,1,653.15,0.8006,High Value,1,P1 - High Risk + High Value,1,222,Medium,652.89,Prepaid,No Contract,1731,0.654,222
+109538,0.4582306884255973,High Risk,1,649.33,0.799,High Value,1,P1 - High Risk + High Value,1,223,Medium,648.66,Prepaid,No Contract,1732,0.6538,223
+108797,0.4580140363697225,High Risk,1,1317.44,0.99,High Value,1,P1 - High Risk + High Value,1,224,High,1308.06,Postpaid,Month-to-Month,1736,0.653,224
+117553,0.4578771425728788,High Risk,1,606.79,0.7582,High Value,1,P1 - High Risk + High Value,1,225,Medium,606.15,Prepaid,No Contract,1737,0.6528,225
+112868,0.4576093579124838,High Risk,1,605.93,0.7572,High Value,1,P1 - High Risk + High Value,1,226,Medium,604.92,Prepaid,No Contract,1742,0.6518,226
+116762,0.4572626058867227,High Risk,1,1232.1,0.9762,High Value,1,P1 - High Risk + High Value,1,227,High,1231.55,Postpaid,2 Year,1744,0.6514,227
+110364,0.4559765269662842,High Risk,1,608.59,0.761,High Value,1,P1 - High Risk + High Value,1,228,Medium,608.15,Prepaid,No Contract,1759,0.6484,228
+121751,0.4558972315091504,High Risk,1,613.18,0.7642,High Value,1,P1 - High Risk + High Value,1,229,Medium,613.18,Prepaid,No Contract,1760,0.6482,229
+118575,0.4558496548007819,High Risk,1,607.54,0.7594,High Value,1,P1 - High Risk + High Value,1,230,Medium,605.1,Postpaid,Month-to-Month,1761,0.648,230
+124673,0.4556610001628594,High Risk,1,1199.14,0.9702,High Value,1,P1 - High Risk + High Value,1,231,High,1198.31,Postpaid,Month-to-Month,1763,0.6476,231
+111595,0.4555963261597083,High Risk,1,1271.7,0.9844,High Value,1,P1 - High Risk + High Value,1,232,High,1268.72,Postpaid,1 Year,1764,0.6474,232
+122545,0.4548083077552737,High Risk,1,818.13,0.8914,High Value,1,P1 - High Risk + High Value,1,233,High,814.8,Postpaid,Month-to-Month,1775,0.6452,233
+118184,0.4545519589400644,High Risk,1,639.41,0.7886,High Value,1,P1 - High Risk + High Value,1,234,Medium,637.2,Prepaid,No Contract,1779,0.6444,234
+100727,0.45401732469284,High Risk,1,682.69,0.8198,High Value,1,P1 - High Risk + High Value,1,235,Medium,678.21,Prepaid,No Contract,1783,0.6436,235
+112343,0.4535769526397503,High Risk,1,726.12,0.8448,High Value,1,P1 - High Risk + High Value,1,236,Medium,702.99,Postpaid,2 Year,1790,0.6422,236
+102673,0.4532799537218436,High Risk,1,655.08,0.8018,High Value,1,P1 - High Risk + High Value,1,237,Medium,654.1,Prepaid,No Contract,1794,0.6414,237
+100669,0.4530184692074727,High Risk,1,1146.52,0.9576,High Value,1,P1 - High Risk + High Value,1,238,High,1146.52,Postpaid,Month-to-Month,1799,0.6404,238
+107899,0.4529518604269184,High Risk,1,607.03,0.7588,High Value,1,P1 - High Risk + High Value,1,239,Medium,607.03,Prepaid,No Contract,1801,0.64,239
+114892,0.4515834058676861,High Risk,1,900.8,0.9266,High Value,1,P1 - High Risk + High Value,1,240,High,900.8,Postpaid,Month-to-Month,1811,0.638,240
+102893,0.451193067622124,High Risk,1,659.59,0.8046,High Value,1,P1 - High Risk + High Value,1,241,Medium,657.42,Prepaid,No Contract,1815,0.6372,241
+115228,0.4502965562814964,High Risk,1,711.6,0.8374,High Value,1,P1 - High Risk + High Value,1,242,Medium,711.23,Postpaid,Month-to-Month,1826,0.635,242
+112639,0.4485776761567247,High Risk,1,1026.49,0.9426,High Value,1,P1 - High Risk + High Value,1,243,High,1026.49,Postpaid,Month-to-Month,1849,0.6304,243
+112119,0.4484268067273351,High Risk,1,628.8,0.7798,High Value,1,P1 - High Risk + High Value,1,244,Medium,628.69,Prepaid,No Contract,1850,0.6302,244
+111938,0.4482256097899298,High Risk,1,705.02,0.8324,High Value,1,P1 - High Risk + High Value,1,245,Medium,703.42,Postpaid,Month-to-Month,1855,0.6292,245
+108025,0.448094073803532,High Risk,1,622.3,0.773,High Value,1,P1 - High Risk + High Value,1,246,Medium,621.6,Prepaid,No Contract,1857,0.6288,246
+119010,0.4479821777809626,High Risk,1,639.86,0.7896,High Value,1,P1 - High Risk + High Value,1,247,Medium,639.86,Prepaid,No Contract,1861,0.628,247
+117395,0.4476632113337359,High Risk,1,629.23,0.78,High Value,1,P1 - High Risk + High Value,1,248,Medium,628.7,Prepaid,No Contract,1866,0.627,248
+117897,0.4466673767074495,High Risk,1,645.33,0.7952,High Value,1,P1 - High Risk + High Value,1,249,Medium,644.94,Prepaid,No Contract,1878,0.6246,249
+108513,0.4465346044196042,High Risk,1,676.32,0.8154,High Value,1,P1 - High Risk + High Value,1,250,Medium,675.62,Prepaid,No Contract,1882,0.6238,250
+124080,0.4457564493845757,High Risk,1,1061.92,0.9464,High Value,1,P1 - High Risk + High Value,1,251,High,1056.52,Postpaid,Month-to-Month,1889,0.6224,251
+108275,0.4457301549380817,High Risk,1,1361.65,0.9934,High Value,1,P1 - High Risk + High Value,1,252,High,1345.39,Postpaid,Month-to-Month,1891,0.622,252
+104413,0.4453154021569602,High Risk,1,662.27,0.8068,High Value,1,P1 - High Risk + High Value,1,253,Medium,660.93,Prepaid,No Contract,1900,0.6202,253
+103883,0.4452622179015645,High Risk,1,641.99,0.7914,High Value,1,P1 - High Risk + High Value,1,254,Medium,641.99,Prepaid,No Contract,1901,0.62,254
+107391,0.4446745219458158,High Risk,1,645.48,0.7956,High Value,1,P1 - High Risk + High Value,1,255,Medium,639.96,Prepaid,No Contract,1911,0.618,255
+108233,0.4446373787645601,High Risk,1,769.69,0.866,High Value,1,P1 - High Risk + High Value,1,256,Medium,769.55,Postpaid,1 Year,1912,0.6178,256
+108913,0.4445068384353125,High Risk,1,686.13,0.8226,High Value,1,P1 - High Risk + High Value,1,257,Medium,676.47,Prepaid,No Contract,1917,0.6168,257
+115306,0.4442936341243499,High Risk,1,624.81,0.7756,High Value,1,P1 - High Risk + High Value,1,258,Medium,622.9,Prepaid,No Contract,1918,0.6166,258
+100963,0.4441155631269563,High Risk,1,778.02,0.8707,High Value,1,P1 - High Risk + High Value,1,259,Medium,777.46,Postpaid,1 Year,1922,0.6158,259
+119911,0.4436330337417368,High Risk,1,731.77,0.847,High Value,1,P1 - High Risk + High Value,1,260,Medium,590.0,Postpaid,1 Year,1929,0.6144,260
+115332,0.4429314065836668,High Risk,1,802.27,0.8836,High Value,1,P1 - High Risk + High Value,1,261,High,801.82,Postpaid,1 Year,1938,0.6126,261
+111822,0.4425369066028531,High Risk,1,700.39,0.8296,High Value,1,P1 - High Risk + High Value,1,262,Medium,699.36,Prepaid,No Contract,1943,0.6116,262
+120495,0.442497027838468,High Risk,1,724.39,0.8436,High Value,1,P1 - High Risk + High Value,1,263,Medium,724.39,Postpaid,1 Year,1945,0.6112,263
+105383,0.4416998399083791,High Risk,1,666.37,0.8096,High Value,1,P1 - High Risk + High Value,1,264,Medium,665.57,Prepaid,No Contract,1957,0.6088,264
+121919,0.4414038531311043,High Risk,1,813.3,0.889,High Value,1,P1 - High Risk + High Value,1,265,High,812.71,Postpaid,Month-to-Month,1962,0.6078,265
+110575,0.4413606140276663,High Risk,1,605.86,0.757,High Value,1,P1 - High Risk + High Value,1,266,Medium,604.9,Prepaid,No Contract,1963,0.6076,266
+117875,0.441306080409945,High Risk,1,697.86,0.8282,High Value,1,P1 - High Risk + High Value,1,267,Medium,685.3,Prepaid,No Contract,1964,0.6074,267
+113386,0.4412369897107511,High Risk,1,647.98,0.7974,High Value,1,P1 - High Risk + High Value,1,268,Medium,646.4,Prepaid,No Contract,1965,0.6072,268
+116010,0.440733897302381,High Risk,1,778.02,0.8707,High Value,1,P1 - High Risk + High Value,1,269,Medium,740.11,Postpaid,Month-to-Month,1968,0.6066,269
+115860,0.4400710732688345,High Risk,1,609.38,0.7618,High Value,1,P1 - High Risk + High Value,1,270,Medium,580.24,Postpaid,Month-to-Month,1973,0.6056,270
+109492,0.4393016904818282,High Risk,1,664.72,0.8084,High Value,1,P1 - High Risk + High Value,1,271,Medium,664.08,Prepaid,No Contract,1980,0.6042,271
+114392,0.4392850254721896,High Risk,1,716.7,0.8392,High Value,1,P1 - High Risk + High Value,1,272,Medium,715.06,Prepaid,No Contract,1983,0.6036,272
+100950,0.4385524912448804,High Risk,1,615.66,0.7658,High Value,1,P1 - High Risk + High Value,1,273,Medium,613.34,Prepaid,No Contract,1992,0.6018,273
+115555,0.4380884443106952,High Risk,1,608.05,0.7602,High Value,1,P1 - High Risk + High Value,1,274,Medium,605.34,Prepaid,No Contract,2000,0.6002,274
+101980,0.4371203914021257,High Risk,1,607.5,0.759,High Value,1,P1 - High Risk + High Value,1,275,Medium,606.46,Prepaid,No Contract,2007,0.5988,275
+106498,0.4368305895787257,High Risk,1,709.45,0.8358,High Value,1,P1 - High Risk + High Value,1,276,Medium,707.8,Prepaid,No Contract,2011,0.598,276
+105428,0.4365726660538506,High Risk,1,634.95,0.785,High Value,1,P1 - High Risk + High Value,1,277,Medium,633.23,Prepaid,No Contract,2016,0.597,277
+116567,0.4360281270477781,High Risk,1,1243.13,0.9784,High Value,1,P1 - High Risk + High Value,1,278,High,1238.63,Postpaid,Month-to-Month,2027,0.5948,278
+108011,0.4352278261189351,High Risk,1,603.04,0.7538,High Value,1,P1 - High Risk + High Value,1,279,Medium,601.86,Prepaid,No Contract,2043,0.5916,279
+104267,0.4346291675768851,High Risk,1,633.5,0.784,High Value,1,P1 - High Risk + High Value,1,280,Medium,631.61,Prepaid,No Contract,2049,0.5904,280
+109942,0.4336530953627486,High Risk,1,612.58,0.7638,High Value,1,P1 - High Risk + High Value,1,281,Medium,610.51,Prepaid,No Contract,2062,0.5878,281
+101263,0.4330951753149429,High Risk,1,1047.49,0.9442,High Value,1,P1 - High Risk + High Value,1,282,High,1044.84,Postpaid,1 Year,2065,0.5872,282
+124036,0.4325934482689545,High Risk,1,634.19,0.7846,High Value,1,P1 - High Risk + High Value,1,283,Medium,633.44,Prepaid,No Contract,2073,0.5856,283
+111317,0.4324410623072831,High Risk,1,661.11,0.8056,High Value,1,P1 - High Risk + High Value,1,284,Medium,660.94,Prepaid,No Contract,2076,0.585,284
+120723,0.4313604221685597,High Risk,1,618.03,0.769,High Value,1,P1 - High Risk + High Value,1,285,Medium,616.8,Prepaid,No Contract,2090,0.5822,285
+114932,0.4313450978582219,High Risk,1,621.05,0.771,High Value,1,P1 - High Risk + High Value,1,286,Medium,620.3,Prepaid,No Contract,2091,0.582,286
+120157,0.4308782525908602,High Risk,1,1141.32,0.957,High Value,1,P1 - High Risk + High Value,1,287,High,1126.14,Postpaid,Month-to-Month,2097,0.5808,287
+106865,0.4307156654081167,High Risk,1,729.65,0.8462,High Value,1,P1 - High Risk + High Value,1,288,Medium,729.47,Postpaid,Month-to-Month,2101,0.58,288
+113282,0.4296424598421165,High Risk,1,1095.02,0.9504,High Value,1,P1 - High Risk + High Value,1,289,High,1094.71,Postpaid,Month-to-Month,2120,0.5762,289
+124742,0.4292872292764402,High Risk,1,638.49,0.7878,High Value,1,P1 - High Risk + High Value,1,290,Medium,637.13,Prepaid,No Contract,2128,0.5746,290
+100007,0.42855356821768,High Risk,1,706.9,0.8338,High Value,1,P1 - High Risk + High Value,1,291,Medium,705.94,Prepaid,No Contract,2142,0.5718,291
+123230,0.4283405356314639,High Risk,1,1492.82,0.9996,High Value,1,P1 - High Risk + High Value,1,292,High,1492.41,Postpaid,1 Year,2144,0.5714,292
+106861,0.4280746582695285,High Risk,1,753.04,0.858,High Value,1,P1 - High Risk + High Value,1,293,Medium,753.04,Postpaid,2 Year,2147,0.5708,293
+108889,0.4278972998349336,High Risk,1,946.59,0.9372,High Value,1,P1 - High Risk + High Value,1,294,High,907.83,Postpaid,Month-to-Month,2150,0.5702,294
+113772,0.4274802644618538,High Risk,1,706.71,0.8336,High Value,1,P1 - High Risk + High Value,1,295,Medium,705.85,Postpaid,Month-to-Month,2155,0.5692,295
+122311,0.4274731918747763,High Risk,1,1052.75,0.945,High Value,1,P1 - High Risk + High Value,1,296,High,862.74,Postpaid,Month-to-Month,2156,0.569,296
+120599,0.4272948676881295,High Risk,1,1198.93,0.97,High Value,1,P1 - High Risk + High Value,1,297,High,1198.93,Postpaid,1 Year,2159,0.5684,297
+110632,0.4265813612786998,High Risk,1,662.5,0.807,High Value,1,P1 - High Risk + High Value,1,298,Medium,660.58,Prepaid,No Contract,2165,0.5672,298
+114479,0.4260363163048003,High Risk,1,1135.78,0.9554,High Value,1,P1 - High Risk + High Value,1,299,High,1133.81,Postpaid,Month-to-Month,2170,0.5662,299
+106827,0.4255434177193088,High Risk,1,1352.6,0.9926,High Value,1,P1 - High Risk + High Value,1,300,High,1335.01,Postpaid,Month-to-Month,2179,0.5644,300
+124483,0.425467086296905,High Risk,1,704.56,0.832,High Value,1,P1 - High Risk + High Value,1,301,Medium,704.56,Postpaid,Month-to-Month,2183,0.5636,301
+113426,0.4246088081333596,High Risk,1,645.24,0.795,High Value,1,P1 - High Risk + High Value,1,302,Medium,640.59,Prepaid,No Contract,2195,0.5612,302
+120173,0.4242013349238926,High Risk,1,810.04,0.887,High Value,1,P1 - High Risk + High Value,1,303,High,804.87,Postpaid,Month-to-Month,2201,0.56,303
+109513,0.4238689324120194,High Risk,1,1262.32,0.9826,High Value,1,P1 - High Risk + High Value,1,304,High,1261.73,Postpaid,Month-to-Month,2206,0.559,304
+101081,0.4238123385311748,High Risk,1,643.29,0.793,High Value,1,P1 - High Risk + High Value,1,305,Medium,642.26,Prepaid,No Contract,2208,0.5586,305
+115047,0.4236259279476919,High Risk,1,857.18,0.9116,High Value,1,P1 - High Risk + High Value,1,306,High,857.13,Postpaid,Month-to-Month,2212,0.5578,306
+123628,0.4225666590703379,High Risk,1,907.36,0.929,High Value,1,P1 - High Risk + High Value,1,307,High,906.71,Postpaid,Month-to-Month,2228,0.5546,307
+113621,0.4225422638746544,High Risk,1,818.74,0.8916,High Value,1,P1 - High Risk + High Value,1,308,High,817.99,Postpaid,1 Year,2230,0.5542,308
+100018,0.4219239479757016,High Risk,1,893.52,0.9246,High Value,1,P1 - High Risk + High Value,1,309,High,892.99,Postpaid,Month-to-Month,2239,0.5524,309
+116389,0.4207794653733185,High Risk,1,1182.01,0.9654,High Value,1,P1 - High Risk + High Value,1,310,High,1179.35,Postpaid,Month-to-Month,2250,0.5502,310
+103873,0.4204037710111886,High Risk,1,1091.21,0.95,High Value,1,P1 - High Risk + High Value,1,311,High,1086.63,Postpaid,Month-to-Month,2255,0.5492,311
+103955,0.4187798771554766,High Risk,1,651.23,0.7994,High Value,1,P1 - High Risk + High Value,1,312,Medium,650.47,Prepaid,No Contract,2276,0.545,312
+110501,0.4186189640016143,High Risk,1,698.59,0.8286,High Value,1,P1 - High Risk + High Value,1,313,Medium,698.58,Prepaid,No Contract,2278,0.5446,313
+124328,0.4182687931776238,High Risk,1,630.74,0.7822,High Value,1,P1 - High Risk + High Value,1,314,Medium,630.66,Prepaid,No Contract,2282,0.5438,314
+104722,0.4180911622548192,High Risk,1,760.89,0.8608,High Value,1,P1 - High Risk + High Value,1,315,Medium,759.29,Postpaid,Month-to-Month,2284,0.5434,315
+101633,0.4174318415152761,High Risk,1,937.78,0.9362,High Value,1,P1 - High Risk + High Value,1,316,High,936.57,Postpaid,Month-to-Month,2296,0.541,316
+109880,0.4166771727358614,High Risk,1,862.99,0.9142,High Value,1,P1 - High Risk + High Value,1,317,High,826.49,Postpaid,Month-to-Month,2300,0.5402,317
+103337,0.4162859308377371,High Risk,1,641.91,0.7912,High Value,1,P1 - High Risk + High Value,1,318,Medium,550.65,Postpaid,1 Year,2302,0.5398,318
+124261,0.4154568071301752,High Risk,1,748.26,0.8552,High Value,1,P1 - High Risk + High Value,1,319,Medium,747.17,Postpaid,1 Year,2312,0.5378,319
+123224,0.4145459311951668,High Risk,1,1313.83,0.9896,High Value,1,P1 - High Risk + High Value,1,320,High,1313.07,Postpaid,Month-to-Month,2321,0.536,320
+114402,0.4143194731535947,High Risk,1,814.49,0.8896,High Value,1,P1 - High Risk + High Value,1,321,High,812.07,Postpaid,Month-to-Month,2325,0.5352,321
+108662,0.4142833591374567,High Risk,1,1223.9,0.975,High Value,1,P1 - High Risk + High Value,1,322,High,1199.8,Postpaid,1 Year,2326,0.535,322
+116376,0.4136755282118001,High Risk,1,659.1,0.8042,High Value,1,P1 - High Risk + High Value,1,323,Medium,658.82,Prepaid,No Contract,2333,0.5336,323
+115880,0.4130777574389559,High Risk,1,777.38,0.8696,High Value,1,P1 - High Risk + High Value,1,324,Medium,767.17,Postpaid,Month-to-Month,2343,0.5316,324
+106891,0.4129315714385099,High Risk,1,819.84,0.892,High Value,1,P1 - High Risk + High Value,1,325,High,818.09,Postpaid,Month-to-Month,2346,0.531,325
+111459,0.4126192233775585,High Risk,1,608.22,0.7604,High Value,1,P1 - High Risk + High Value,1,326,Medium,606.71,Postpaid,1 Year,2350,0.5302,326
+102718,0.4125565940604735,High Risk,1,840.81,0.902,High Value,1,P1 - High Risk + High Value,1,327,High,840.11,Postpaid,1 Year,2351,0.53,327
+120145,0.4122156442290299,High Risk,1,796.36,0.8806,High Value,1,P1 - High Risk + High Value,1,328,Medium,785.4,Postpaid,Month-to-Month,2360,0.5282,328
+121117,0.4109083550497425,High Risk,1,859.75,0.9126,High Value,1,P1 - High Risk + High Value,1,329,High,851.7,Postpaid,1 Year,2369,0.5264,329
+102349,0.4102777419332676,High Risk,1,981.87,0.9404,High Value,1,P1 - High Risk + High Value,1,330,High,981.27,Postpaid,1 Year,2374,0.5254,330
+118279,0.4097153706305489,High Risk,1,605.58,0.7568,High Value,1,P1 - High Risk + High Value,1,331,Medium,603.44,Prepaid,No Contract,2377,0.5248,331
+118867,0.409547927512384,High Risk,1,630.73,0.782,High Value,1,P1 - High Risk + High Value,1,332,Medium,630.61,Prepaid,No Contract,2381,0.524,332
+117286,0.4094683028692111,High Risk,1,789.3,0.8772,High Value,1,P1 - High Risk + High Value,1,333,Medium,789.27,Postpaid,Month-to-Month,2384,0.5234,333
+114551,0.4094550277533114,High Risk,1,772.38,0.8668,High Value,1,P1 - High Risk + High Value,1,334,Medium,771.58,Postpaid,1 Year,2385,0.5232,334
+114793,0.4093977396735436,High Risk,1,599.7,0.7512,High Value,1,P1 - High Risk + High Value,1,335,Medium,598.95,Postpaid,Month-to-Month,2386,0.523,335
+124309,0.409109335318345,High Risk,1,797.32,0.8808,High Value,1,P1 - High Risk + High Value,1,336,Medium,796.17,Postpaid,Month-to-Month,2389,0.5224,336
+116150,0.4088937062976058,High Risk,1,689.17,0.8246,High Value,1,P1 - High Risk + High Value,1,337,Medium,688.54,Prepaid,No Contract,2391,0.522,337
+115845,0.4084634983127015,High Risk,1,788.98,0.877,High Value,1,P1 - High Risk + High Value,1,338,Medium,788.59,Postpaid,Month-to-Month,2396,0.521,338
+103032,0.4081724195988328,High Risk,1,608.88,0.7616,High Value,1,P1 - High Risk + High Value,1,339,Medium,608.24,Prepaid,No Contract,2404,0.5194,339
+122519,0.4073363220875009,High Risk,1,852.99,0.9088,High Value,1,P1 - High Risk + High Value,1,340,High,852.22,Postpaid,1 Year,2411,0.518,340
+111637,0.4069846511041495,High Risk,1,638.13,0.7876,High Value,1,P1 - High Risk + High Value,1,341,Medium,632.33,Prepaid,No Contract,2413,0.5176,341
+101239,0.4063660912948099,High Risk,1,672.06,0.8132,High Value,1,P1 - High Risk + High Value,1,342,Medium,671.12,Postpaid,Month-to-Month,2420,0.5162,342
+101572,0.4061642455230564,High Risk,1,629.72,0.7808,High Value,1,P1 - High Risk + High Value,1,343,Medium,628.97,Prepaid,No Contract,2425,0.5152,343
+110377,0.4058762614705823,High Risk,1,633.51,0.7842,High Value,1,P1 - High Risk + High Value,1,344,Medium,632.37,Prepaid,No Contract,2427,0.5148,344
+104489,0.4058521962076714,High Risk,1,904.97,0.9284,High Value,1,P1 - High Risk + High Value,1,345,High,893.63,Postpaid,Month-to-Month,2428,0.5146,345
+117832,0.4056601505542919,High Risk,1,617.06,0.7676,High Value,1,P1 - High Risk + High Value,1,346,Medium,616.71,Prepaid,No Contract,2431,0.514,346
+103903,0.4055046982857912,High Risk,1,1025.13,0.9424,High Value,1,P1 - High Risk + High Value,1,347,High,1023.05,Postpaid,Month-to-Month,2434,0.5134,347
+105932,0.4048574192935247,High Risk,1,721.1,0.841,High Value,1,P1 - High Risk + High Value,1,348,Medium,720.88,Prepaid,No Contract,2440,0.5122,348
+104834,0.4031134289108771,High Risk,1,633.38,0.7838,High Value,1,P1 - High Risk + High Value,1,349,Medium,632.91,Prepaid,No Contract,2454,0.5094,349
+113249,0.4029083509269009,High Risk,1,1164.98,0.9608,High Value,1,P1 - High Risk + High Value,1,350,High,1164.47,Postpaid,Month-to-Month,2456,0.509,350
+123307,0.4020405516211335,High Risk,1,880.86,0.9206,High Value,1,P1 - High Risk + High Value,1,351,High,880.81,Postpaid,Month-to-Month,2461,0.508,351
+110977,0.4018156598014081,High Risk,1,1109.2,0.9518,High Value,1,P1 - High Risk + High Value,1,352,High,1107.19,Postpaid,1 Year,2464,0.5074,352
+124967,0.4008033299762149,High Risk,1,1054.02,0.9456,High Value,1,P1 - High Risk + High Value,1,353,High,1053.6,Postpaid,1 Year,2476,0.505,353
+104166,0.4006256193738622,High Risk,1,829.33,0.8972,High Value,1,P1 - High Risk + High Value,1,354,High,828.31,Postpaid,Month-to-Month,2478,0.5046,354
+106030,0.3991555896423183,High Risk,1,710.33,0.8362,High Value,1,P1 - High Risk + High Value,1,355,Medium,708.62,Prepaid,No Contract,2491,0.502,355
+123753,0.3986467069845504,High Risk,1,630.32,0.7814,High Value,1,P1 - High Risk + High Value,1,356,Medium,629.56,Prepaid,No Contract,2495,0.5012,356
+106044,0.3985797039595745,High Risk,1,703.01,0.831,High Value,1,P1 - High Risk + High Value,1,357,Medium,700.35,Postpaid,1 Year,2496,0.501,357
+119923,0.3984965414756211,High Risk,1,697.76,0.828,High Value,1,P1 - High Risk + High Value,1,358,Medium,688.45,Postpaid,Month-to-Month,2497,0.5008,358
+108098,0.398297260352298,High Risk,1,1408.7,0.997,High Value,1,P1 - High Risk + High Value,1,359,High,1408.18,Postpaid,Month-to-Month,2500,0.5002,359
+105001,0.3982927887097038,High Risk,1,600.97,0.7522,High Value,1,P1 - High Risk + High Value,1,360,Medium,598.89,Prepaid,No Contract,2501,0.5,360
+120247,0.3982374422145301,High Risk,1,893.43,0.9244,High Value,1,P1 - High Risk + High Value,1,361,High,892.28,Postpaid,Month-to-Month,2502,0.4998,361
+120870,0.3978559669675018,High Risk,1,748.98,0.8555,High Value,1,P1 - High Risk + High Value,1,362,Medium,746.4,Postpaid,2 Year,2510,0.4982,362
+120978,0.3978413488551512,High Risk,1,1223.26,0.9748,High Value,1,P1 - High Risk + High Value,1,363,High,1223.26,Postpaid,1 Year,2511,0.498,363
+114115,0.3977803528646604,High Risk,1,1266.46,0.983,High Value,1,P1 - High Risk + High Value,1,364,High,1266.08,Postpaid,1 Year,2512,0.4978,364
+118419,0.3968222240920769,High Risk,1,1159.07,0.9594,High Value,1,P1 - High Risk + High Value,1,365,High,1153.04,Postpaid,Month-to-Month,2523,0.4956,365
+103762,0.3967291786294616,High Risk,1,639.66,0.789,High Value,1,P1 - High Risk + High Value,1,366,Medium,638.88,Prepaid,No Contract,2525,0.4952,366
+105818,0.3966448412738568,High Risk,1,724.02,0.843,High Value,1,P1 - High Risk + High Value,1,367,Medium,723.85,Postpaid,Month-to-Month,2527,0.4948,367
+104893,0.3961195023465794,High Risk,1,1183.01,0.9656,High Value,1,P1 - High Risk + High Value,1,368,High,1181.97,Postpaid,1 Year,2531,0.494,368
+104264,0.3946977221876498,High Risk,1,841.92,0.9028,High Value,1,P1 - High Risk + High Value,1,369,High,839.76,Postpaid,1 Year,2542,0.4918,369
+106041,0.3946645681885374,High Risk,1,663.96,0.8076,High Value,1,P1 - High Risk + High Value,1,370,Medium,663.87,Prepaid,No Contract,2543,0.4916,370
+113285,0.3929835416176898,High Risk,1,834.91,0.8998,High Value,1,P1 - High Risk + High Value,1,371,High,827.42,Postpaid,1 Year,2557,0.4888,371
+121122,0.3927742374549269,High Risk,1,1034.29,0.943,High Value,1,P1 - High Risk + High Value,1,372,High,1033.78,Postpaid,Month-to-Month,2560,0.4882,372
+103627,0.3925972504680681,High Risk,1,884.93,0.9224,High Value,1,P1 - High Risk + High Value,1,373,High,867.11,Postpaid,Month-to-Month,2565,0.4872,373
+111085,0.3923850169862592,High Risk,1,624.08,0.7746,High Value,1,P1 - High Risk + High Value,1,374,Medium,623.52,Prepaid,No Contract,2570,0.4862,374
+112838,0.3923695865727761,High Risk,1,1269.66,0.984,High Value,1,P1 - High Risk + High Value,1,375,High,1266.22,Postpaid,Month-to-Month,2572,0.4858,375
+115612,0.391990603817502,High Risk,1,749.53,0.856,High Value,1,P1 - High Risk + High Value,1,376,Medium,749.53,Prepaid,No Contract,2580,0.4842,376
+118129,0.3919784721154335,High Risk,1,783.42,0.873,High Value,1,P1 - High Risk + High Value,1,377,Medium,780.0,Postpaid,Month-to-Month,2581,0.484,377
+111689,0.3919254834781893,High Risk,1,728.24,0.8456,High Value,1,P1 - High Risk + High Value,1,378,Medium,727.44,Postpaid,Month-to-Month,2582,0.4838,378
+122334,0.3913057756594661,High Risk,1,1073.21,0.9478,High Value,1,P1 - High Risk + High Value,1,379,High,1071.58,Postpaid,1 Year,2590,0.4822,379
+105548,0.3912786578599786,High Risk,1,866.7,0.9152,High Value,1,P1 - High Risk + High Value,1,380,High,865.56,Postpaid,Month-to-Month,2591,0.482,380
+107277,0.3911903899234296,High Risk,1,856.92,0.9114,High Value,1,P1 - High Risk + High Value,1,381,High,856.79,Postpaid,Month-to-Month,2593,0.4816,381
+107645,0.3898089970861448,High Risk,1,1033.26,0.9428,High Value,1,P1 - High Risk + High Value,1,382,High,1033.2,Postpaid,Month-to-Month,2611,0.478,382
+105193,0.389768078492744,High Risk,1,603.37,0.754,High Value,1,P1 - High Risk + High Value,1,383,Medium,602.74,Prepaid,No Contract,2612,0.4778,383
+120927,0.3893899493417531,High Risk,1,760.31,0.8604,High Value,1,P1 - High Risk + High Value,1,384,Medium,759.85,Postpaid,Month-to-Month,2614,0.4774,384
+112420,0.3892443074577108,High Risk,1,642.96,0.7924,High Value,1,P1 - High Risk + High Value,1,385,Medium,637.3,Prepaid,No Contract,2616,0.477,385
+115298,0.3880373237901161,High Risk,1,688.55,0.8244,High Value,1,P1 - High Risk + High Value,1,386,Medium,687.8,Postpaid,Month-to-Month,2626,0.475,386
+103926,0.3880279643593068,High Risk,1,698.14,0.8284,High Value,1,P1 - High Risk + High Value,1,387,Medium,698.09,Prepaid,No Contract,2627,0.4748,387
+112565,0.387589513810613,High Risk,1,705.37,0.8328,High Value,1,P1 - High Risk + High Value,1,388,Medium,704.73,Postpaid,Month-to-Month,2629,0.4744,388
+102400,0.3874161430968819,High Risk,1,1141.03,0.9568,High Value,1,P1 - High Risk + High Value,1,389,High,1140.23,Postpaid,Month-to-Month,2634,0.4734,389
+103930,0.3873055676289904,High Risk,1,694.0,0.8266,High Value,1,P1 - High Risk + High Value,1,390,Medium,693.35,Prepaid,No Contract,2639,0.4724,390
+109628,0.3865487351915522,High Risk,1,631.21,0.7826,High Value,1,P1 - High Risk + High Value,1,391,Medium,631.21,Prepaid,No Contract,2647,0.4708,391
+115402,0.3856056267890269,High Risk,1,646.09,0.7964,High Value,1,P1 - High Risk + High Value,1,392,Medium,645.28,Prepaid,No Contract,2655,0.4692,392
+118062,0.385122645107791,High Risk,1,767.47,0.8646,High Value,1,P1 - High Risk + High Value,1,393,Medium,767.47,Postpaid,Month-to-Month,2660,0.4682,393
+124794,0.3846989384026559,High Risk,1,603.41,0.7542,High Value,1,P1 - High Risk + High Value,1,394,Medium,602.71,Postpaid,Month-to-Month,2664,0.4674,394
+119533,0.3845477385380079,High Risk,1,617.3,0.7682,High Value,1,P1 - High Risk + High Value,1,395,Medium,616.5,Prepaid,No Contract,2669,0.4664,395
+111767,0.3844377813894705,High Risk,1,1116.67,0.9528,High Value,1,P1 - High Risk + High Value,1,396,High,1114.7,Postpaid,2 Year,2672,0.4658,396
+115760,0.3839566799740406,High Risk,1,766.28,0.8638,High Value,1,P1 - High Risk + High Value,1,397,Medium,754.36,Postpaid,Month-to-Month,2676,0.465,397
+109990,0.3838175201351558,High Risk,1,664.3,0.8078,High Value,1,P1 - High Risk + High Value,1,398,Medium,661.31,Prepaid,No Contract,2678,0.4646,398
+105118,0.3831939131605993,High Risk,1,833.55,0.8996,High Value,1,P1 - High Risk + High Value,1,399,High,833.55,Postpaid,Month-to-Month,2682,0.4638,399
+113942,0.3826115008664087,High Risk,1,845.24,0.9051,High Value,1,P1 - High Risk + High Value,1,400,High,842.78,Postpaid,Month-to-Month,2686,0.463,400
+123364,0.3822344495847858,High Risk,1,866.93,0.9154,High Value,1,P1 - High Risk + High Value,1,401,High,865.59,Postpaid,Month-to-Month,2692,0.4618,401
+110390,0.3821293907240403,High Risk,1,786.74,0.8754,High Value,1,P1 - High Risk + High Value,1,402,Medium,777.79,Postpaid,Month-to-Month,2694,0.4614,402
+124521,0.3818521712704048,High Risk,1,857.42,0.9118,High Value,1,P1 - High Risk + High Value,1,403,High,856.3,Postpaid,Month-to-Month,2695,0.4612,403
+112847,0.3814080964594283,High Risk,1,1039.23,0.9434,High Value,1,P1 - High Risk + High Value,1,404,High,963.93,Postpaid,Month-to-Month,2701,0.46,404
+118335,0.3812971675718136,High Risk,1,1230.38,0.976,High Value,1,P1 - High Risk + High Value,1,405,High,1229.57,Postpaid,1 Year,2702,0.4598,405
+101990,0.3811364064005597,High Risk,1,598.39,0.7504,High Value,1,P1 - High Risk + High Value,1,406,Medium,595.38,Prepaid,No Contract,2703,0.4596,406
+118969,0.3804378433875899,High Risk,1,776.54,0.8694,High Value,1,P1 - High Risk + High Value,1,407,Medium,774.17,Prepaid,No Contract,2708,0.4586,407
+106743,0.3804284268639896,High Risk,1,637.35,0.7866,High Value,1,P1 - High Risk + High Value,1,408,Medium,636.91,Prepaid,No Contract,2709,0.4584,408
+112539,0.3802855274955183,High Risk,1,893.13,0.9242,High Value,1,P1 - High Risk + High Value,1,409,High,892.03,Postpaid,Month-to-Month,2711,0.458,409
+100624,0.3796263635518492,High Risk,1,748.98,0.8555,High Value,1,P1 - High Risk + High Value,1,410,Medium,748.05,Postpaid,Month-to-Month,2716,0.457,410
+123316,0.3791332675100219,High Risk,1,655.83,0.8026,High Value,1,P1 - High Risk + High Value,1,411,Medium,655.79,Prepaid,No Contract,2718,0.4566,411
+113420,0.3788881756045453,High Risk,1,843.36,0.9036,High Value,1,P1 - High Risk + High Value,1,412,High,841.79,Postpaid,Month-to-Month,2723,0.4556,412
+114591,0.3788678477075217,High Risk,1,807.35,0.8861,High Value,1,P1 - High Risk + High Value,1,413,High,802.88,Postpaid,1 Year,2724,0.4554,413
+122693,0.3781762168671393,High Risk,1,841.26,0.9022,High Value,1,P1 - High Risk + High Value,1,414,High,834.8,Postpaid,2 Year,2728,0.4546,414
+110980,0.3777881759941425,High Risk,1,674.2,0.8146,High Value,1,P1 - High Risk + High Value,1,415,Medium,674.2,Prepaid,No Contract,2730,0.4542,415
+107952,0.3777514674771471,High Risk,1,791.76,0.8782,High Value,1,P1 - High Risk + High Value,1,416,Medium,791.39,Postpaid,Month-to-Month,2731,0.454,416
+113664,0.3775986841098347,High Risk,1,856.83,0.911,High Value,1,P1 - High Risk + High Value,1,417,High,856.3,Postpaid,1 Year,2738,0.4526,417
+113455,0.3774351207175432,High Risk,1,681.86,0.819,High Value,1,P1 - High Risk + High Value,1,418,Medium,681.53,Prepaid,No Contract,2740,0.4522,418
+124008,0.3771557349112415,High Risk,1,854.07,0.9094,High Value,1,P1 - High Risk + High Value,1,419,High,853.67,Postpaid,1 Year,2741,0.452,419
+110894,0.3764830434831023,High Risk,1,641.19,0.791,High Value,1,P1 - High Risk + High Value,1,420,Medium,640.94,Prepaid,No Contract,2746,0.451,420
+123502,0.3763710366193996,High Risk,1,779.99,0.8718,High Value,1,P1 - High Risk + High Value,1,421,Medium,779.21,Postpaid,Month-to-Month,2748,0.4506,421
+103309,0.3761609084298157,High Risk,1,680.74,0.8186,High Value,1,P1 - High Risk + High Value,1,422,Medium,675.54,Prepaid,No Contract,2750,0.4502,422
+115954,0.3758455378172779,High Risk,1,1044.46,0.9436,High Value,1,P1 - High Risk + High Value,1,423,High,1044.46,Postpaid,1 Year,2754,0.4494,423
+114327,0.3752668019666459,High Risk,1,690.98,0.8258,High Value,1,P1 - High Risk + High Value,1,424,Medium,690.53,Postpaid,Month-to-Month,2758,0.4486,424
+102507,0.374710502345832,High Risk,1,1257.3,0.9818,High Value,1,P1 - High Risk + High Value,1,425,High,1256.54,Postpaid,1 Year,2765,0.4472,425
+117627,0.3744368658284161,High Risk,1,1202.58,0.9716,High Value,1,P1 - High Risk + High Value,1,426,High,1202.47,Postpaid,1 Year,2767,0.4468,426
+123438,0.3738170954435708,High Risk,1,685.84,0.8224,High Value,1,P1 - High Risk + High Value,1,427,Medium,684.83,Prepaid,No Contract,2771,0.446,427
+104450,0.3734724196047265,High Risk,1,631.88,0.7834,High Value,1,P1 - High Risk + High Value,1,428,Medium,630.3,Postpaid,Month-to-Month,2773,0.4456,428
+101415,0.3718994422849015,High Risk,1,758.41,0.8594,High Value,1,P1 - High Risk + High Value,1,429,Medium,754.47,Postpaid,2 Year,2786,0.443,429
+109202,0.3717736325818961,High Risk,1,865.32,0.9146,High Value,1,P1 - High Risk + High Value,1,430,High,863.36,Postpaid,Month-to-Month,2790,0.4422,430
+106362,0.3716985513712388,High Risk,1,1112.91,0.9526,High Value,1,P1 - High Risk + High Value,1,431,High,1102.2,Postpaid,Month-to-Month,2791,0.442,431
+107681,0.3716862187347637,High Risk,1,640.71,0.7906,High Value,1,P1 - High Risk + High Value,1,432,Medium,507.52,Postpaid,1 Year,2792,0.4418,432
+118930,0.3712991243904843,High Risk,1,665.35,0.8086,High Value,1,P1 - High Risk + High Value,1,433,Medium,665.35,Prepaid,No Contract,2797,0.4408,433
+111100,0.3706454076220659,High Risk,1,619.03,0.7698,High Value,1,P1 - High Risk + High Value,1,434,Medium,617.09,Prepaid,No Contract,2806,0.439,434
+110372,0.3701962580007858,High Risk,1,694.79,0.827,High Value,1,P1 - High Risk + High Value,1,435,Medium,690.71,Postpaid,Month-to-Month,2812,0.4378,435
+105810,0.3700457747038483,High Risk,1,1123.49,0.954,High Value,1,P1 - High Risk + High Value,1,436,High,1122.91,Postpaid,Month-to-Month,2814,0.4374,436
+102512,0.3697449659894826,High Risk,1,646.28,0.7968,High Value,1,P1 - High Risk + High Value,1,437,Medium,641.44,Prepaid,No Contract,2817,0.4368,437
+116959,0.3686806177484921,High Risk,1,663.88,0.8074,High Value,1,P1 - High Risk + High Value,1,438,Medium,662.15,Prepaid,No Contract,2826,0.435,438
+110053,0.3681701579150144,High Risk,1,937.69,0.936,High Value,1,P1 - High Risk + High Value,1,439,High,935.79,Postpaid,1 Year,2835,0.4332,439
+120110,0.3681525241072486,High Risk,1,1290.54,0.987,High Value,1,P1 - High Risk + High Value,1,440,High,1289.02,Postpaid,Month-to-Month,2836,0.433,440
+109923,0.3680247915675479,High Risk,1,806.84,0.8858,High Value,1,P1 - High Risk + High Value,1,441,High,805.74,Postpaid,Month-to-Month,2837,0.4328,441
+104126,0.3678464357138903,High Risk,1,882.13,0.921,High Value,1,P1 - High Risk + High Value,1,442,High,879.21,Postpaid,1 Year,2840,0.4322,442
+104625,0.3675226558593928,High Risk,1,611.14,0.7624,High Value,1,P1 - High Risk + High Value,1,443,Medium,610.64,Prepaid,No Contract,2846,0.431,443
+103512,0.3652858954615151,High Risk,1,802.35,0.8838,High Value,1,P1 - High Risk + High Value,1,444,High,798.59,Postpaid,1 Year,2870,0.4262,444
+123087,0.3648713139328285,High Risk,1,1161.9,0.9602,High Value,1,P1 - High Risk + High Value,1,445,High,1159.83,Postpaid,2 Year,2871,0.426,445
+124264,0.3645936959526866,High Risk,1,794.13,0.8798,High Value,1,P1 - High Risk + High Value,1,446,Medium,791.76,Postpaid,Month-to-Month,2874,0.4254,446
+116732,0.3645161754403536,High Risk,1,941.67,0.9368,High Value,1,P1 - High Risk + High Value,1,447,High,938.96,Postpaid,1 Year,2875,0.4252,447
+114852,0.3644156517516904,High Risk,1,804.19,0.8844,High Value,1,P1 - High Risk + High Value,1,448,High,803.35,Postpaid,Month-to-Month,2877,0.4248,448
+121354,0.364227527948763,High Risk,1,1207.44,0.9722,High Value,1,P1 - High Risk + High Value,1,449,High,1201.5,Postpaid,Month-to-Month,2878,0.4246,449
+121869,0.3637476210196485,High Risk,1,1391.13,0.996,High Value,1,P1 - High Risk + High Value,1,450,High,1390.55,Postpaid,Month-to-Month,2883,0.4236,450
+101153,0.3633800375564514,High Risk,1,723.98,0.8426,High Value,1,P1 - High Risk + High Value,1,451,Medium,722.98,Prepaid,No Contract,2888,0.4226,451
+111617,0.3630218804242905,High Risk,1,1104.71,0.9512,High Value,1,P1 - High Risk + High Value,1,452,High,1100.94,Postpaid,1 Year,2891,0.422,452
+117927,0.362123699578963,High Risk,1,1194.13,0.969,High Value,1,P1 - High Risk + High Value,1,453,High,1192.58,Postpaid,1 Year,2899,0.4204,453
+114174,0.3616052352438528,High Risk,1,737.19,0.8496,High Value,1,P1 - High Risk + High Value,1,454,Medium,733.73,Postpaid,Month-to-Month,2908,0.4186,454
+119240,0.3608060066231384,High Risk,1,604.62,0.7554,High Value,1,P1 - High Risk + High Value,1,455,Medium,602.96,Prepaid,No Contract,2916,0.417,455
+119164,0.3606834458934167,High Risk,1,1394.15,0.9962,High Value,1,P1 - High Risk + High Value,1,456,High,1392.75,Postpaid,Month-to-Month,2919,0.4164,456
+119654,0.3605587830860822,High Risk,1,742.33,0.852,High Value,1,P1 - High Risk + High Value,1,457,Medium,742.33,Postpaid,Month-to-Month,2921,0.416,457
+117366,0.3587382547398539,High Risk,1,647.22,0.797,High Value,1,P1 - High Risk + High Value,1,458,Medium,646.68,Prepaid,No Contract,2938,0.4126,458
+113893,0.3587261815824815,High Risk,1,690.02,0.8254,High Value,1,P1 - High Risk + High Value,1,459,Medium,689.47,Postpaid,Month-to-Month,2939,0.4124,459
+116237,0.3573405978242386,High Risk,1,1333.38,0.9914,High Value,1,P1 - High Risk + High Value,1,460,High,1332.91,Postpaid,1 Year,2956,0.409,460
+124837,0.3570798944086141,High Risk,1,708.98,0.8352,High Value,1,P1 - High Risk + High Value,1,461,Medium,708.48,Prepaid,No Contract,2960,0.4082,461
+115934,0.3566577911890782,High Risk,1,1440.5,0.9986,High Value,1,P1 - High Risk + High Value,1,462,High,1436.46,Postpaid,Month-to-Month,2964,0.4074,462
+112913,0.3558071983248451,High Risk,1,788.76,0.8764,High Value,1,P1 - High Risk + High Value,1,463,Medium,784.32,Postpaid,1 Year,2971,0.406,463
+122390,0.3555867986622744,High Risk,1,898.39,0.9256,High Value,1,P1 - High Risk + High Value,1,464,High,898.24,Postpaid,Month-to-Month,2976,0.405,464
+113982,0.3555354039792998,High Risk,1,1125.86,0.9542,High Value,1,P1 - High Risk + High Value,1,465,High,1124.39,Postpaid,Month-to-Month,2977,0.4048,465
+116582,0.3550616394486899,High Risk,1,1256.35,0.9816,High Value,1,P1 - High Risk + High Value,1,466,High,1256.16,Postpaid,Month-to-Month,2984,0.4034,466
+104807,0.3541693327118009,High Risk,1,622.9,0.7734,High Value,1,P1 - High Risk + High Value,1,467,Medium,622.9,Prepaid,No Contract,2989,0.4024,467
+102353,0.3540053424913362,High Risk,1,712.1,0.8378,High Value,1,P1 - High Risk + High Value,1,468,Medium,709.22,Postpaid,1 Year,2995,0.4012,468
+112136,0.3539250077634885,High Risk,1,1155.16,0.9588,High Value,1,P1 - High Risk + High Value,1,469,High,1153.45,Postpaid,Month-to-Month,2996,0.401,469
+112658,0.3538977562482618,High Risk,1,611.34,0.7628,High Value,1,P1 - High Risk + High Value,1,470,Medium,610.67,Postpaid,Month-to-Month,2997,0.4008,470
+116931,0.3538860435482842,High Risk,1,844.09,0.904,High Value,1,P1 - High Risk + High Value,1,471,High,841.99,Postpaid,Month-to-Month,2998,0.4006,471
+119271,0.3538641039168713,High Risk,1,883.28,0.9216,High Value,1,P1 - High Risk + High Value,1,472,High,883.11,Postpaid,Month-to-Month,2999,0.4004,472
+117372,0.3527700531077876,High Risk,1,648.5,0.798,High Value,1,P1 - High Risk + High Value,1,473,Medium,647.26,Prepaid,No Contract,3016,0.397,473
+108887,0.3521693757121879,High Risk,1,745.65,0.8538,High Value,1,P1 - High Risk + High Value,1,474,Medium,744.75,Postpaid,Month-to-Month,3019,0.3964,474
+109150,0.3520882936576412,High Risk,1,779.81,0.8716,High Value,1,P1 - High Risk + High Value,1,475,Medium,778.99,Postpaid,1 Year,3021,0.396,475
+116685,0.3520498770796443,High Risk,1,1268.63,0.9836,High Value,1,P1 - High Risk + High Value,1,476,High,1267.59,Postpaid,Month-to-Month,3022,0.3958,476
+108600,0.3519491780893539,High Risk,1,614.65,0.7652,High Value,1,P1 - High Risk + High Value,1,477,Medium,614.62,Prepaid,No Contract,3027,0.3948,477
+104469,0.3517553994839765,High Risk,1,1175.26,0.9632,High Value,1,P1 - High Risk + High Value,1,478,High,1171.78,Postpaid,1 Year,3034,0.3934,478
+111656,0.3514611190274294,High Risk,1,621.18,0.7714,High Value,1,P1 - High Risk + High Value,1,479,Medium,620.95,Prepaid,No Contract,3037,0.3928,479
+113248,0.3514593273811772,High Risk,1,1166.17,0.961,High Value,1,P1 - High Risk + High Value,1,480,High,1166.17,Postpaid,Month-to-Month,3039,0.3924,480
+115132,0.3510267920305637,High Risk,1,845.24,0.9051,High Value,1,P1 - High Risk + High Value,1,481,High,843.62,Postpaid,Month-to-Month,3049,0.3904,481
+122735,0.350849858646146,High Risk,1,1229.17,0.9756,High Value,1,P1 - High Risk + High Value,1,482,High,1225.17,Postpaid,Month-to-Month,3051,0.39,482
+115877,0.3500439901354471,High Risk,1,607.74,0.7598,High Value,1,P1 - High Risk + High Value,1,483,Medium,605.84,Prepaid,No Contract,3071,0.386,483
+103600,0.3492279709589532,High Risk,1,628.17,0.7796,High Value,1,P1 - High Risk + High Value,1,484,Medium,627.43,Prepaid,No Contract,3085,0.3832,484
+124831,0.3487463233920871,High Risk,1,683.3,0.8208,High Value,1,P1 - High Risk + High Value,1,485,Medium,682.3,Prepaid,No Contract,3088,0.3826,485
+124029,0.3484458476910431,High Risk,1,621.38,0.7716,High Value,1,P1 - High Risk + High Value,1,486,Medium,620.52,Prepaid,No Contract,3095,0.3812,486
+115634,0.3484161732181434,High Risk,1,769.02,0.8654,High Value,1,P1 - High Risk + High Value,1,487,Medium,767.39,Postpaid,1 Year,3096,0.381,487
+117436,0.348183485194524,High Risk,1,1171.22,0.9618,High Value,1,P1 - High Risk + High Value,1,488,High,1169.41,Postpaid,Month-to-Month,3100,0.3802,488
+109564,0.3481051903332164,High Risk,1,682.73,0.82,High Value,1,P1 - High Risk + High Value,1,489,Medium,682.46,Postpaid,Month-to-Month,3102,0.3798,489
+118869,0.3479697989719985,High Risk,1,706.2,0.833,High Value,1,P1 - High Risk + High Value,1,490,Medium,705.62,Postpaid,Month-to-Month,3104,0.3794,490
+109179,0.3475004394415489,High Risk,1,703.31,0.8314,High Value,1,P1 - High Risk + High Value,1,491,Medium,702.79,Prepaid,No Contract,3116,0.377,491
+102328,0.3465119935427372,High Risk,1,903.91,0.9274,High Value,1,P1 - High Risk + High Value,1,492,High,903.22,Postpaid,1 Year,3128,0.3746,492
+112880,0.3455930878102441,High Risk,1,676.83,0.816,High Value,1,P1 - High Risk + High Value,1,493,Medium,675.04,Prepaid,No Contract,3141,0.372,493
+100383,0.3454396022262336,High Risk,1,724.05,0.8433,High Value,1,P1 - High Risk + High Value,1,494,Medium,721.95,Postpaid,Month-to-Month,3145,0.3712,494
+111744,0.345078381364364,High Risk,1,650.94,0.7992,High Value,1,P1 - High Risk + High Value,1,495,Medium,650.53,Prepaid,No Contract,3149,0.3704,495
+109877,0.3448074545179743,High Risk,1,669.27,0.8114,High Value,1,P1 - High Risk + High Value,1,496,Medium,669.24,Prepaid,No Contract,3151,0.37,496
+119090,0.3447568326712441,High Risk,1,863.14,0.9144,High Value,1,P1 - High Risk + High Value,1,497,High,853.09,Postpaid,Month-to-Month,3153,0.3696,497
+101814,0.3447357439860419,High Risk,1,1052.45,0.9448,High Value,1,P1 - High Risk + High Value,1,498,High,1049.55,Postpaid,1 Year,3154,0.3694,498
+100027,0.3443569590548702,High Risk,1,1218.46,0.974,High Value,1,P1 - High Risk + High Value,1,499,High,1181.73,Postpaid,2 Year,3161,0.368,499
+103399,0.3442861045810143,High Risk,1,643.09,0.7926,High Value,1,P1 - High Risk + High Value,1,500,Medium,642.15,Prepaid,No Contract,3162,0.3678,500
+108439,0.3434654496015663,High Risk,1,655.55,0.8022,High Value,1,P1 - High Risk + High Value,1,501,Medium,654.91,Prepaid,No Contract,3169,0.3664,501
+102205,0.3432635194594385,High Risk,1,1153.05,0.9586,High Value,1,P1 - High Risk + High Value,1,502,High,1152.66,Postpaid,1 Year,3176,0.365,502
+110615,0.3430745162661319,High Risk,1,962.42,0.9386,High Value,1,P1 - High Risk + High Value,1,503,High,962.32,Postpaid,Month-to-Month,3179,0.3644,503
+119290,0.3429510676410242,High Risk,1,661.13,0.8058,High Value,1,P1 - High Risk + High Value,1,504,Medium,661.13,Postpaid,1 Year,3180,0.3642,504
+113954,0.3428559606529257,High Risk,1,1175.08,0.9628,High Value,1,P1 - High Risk + High Value,1,505,High,1172.12,Postpaid,Month-to-Month,3183,0.3636,505
+110650,0.3427672001510849,High Risk,1,643.9,0.7936,High Value,1,P1 - High Risk + High Value,1,506,Medium,642.58,Prepaid,No Contract,3184,0.3634,506
+101688,0.3421438789687162,High Risk,1,640.17,0.79,High Value,1,P1 - High Risk + High Value,1,507,Medium,639.34,Prepaid,No Contract,3190,0.3622,507
+102497,0.3420965298973596,High Risk,1,1247.4,0.9798,High Value,1,P1 - High Risk + High Value,1,508,High,1246.37,Postpaid,Month-to-Month,3191,0.362,508
+116947,0.3419652771921292,High Risk,1,659.8,0.8048,High Value,1,P1 - High Risk + High Value,1,509,Medium,659.13,Prepaid,No Contract,3192,0.3618,509
+109067,0.3413396417942526,High Risk,1,725.16,0.8442,High Value,1,P1 - High Risk + High Value,1,510,Medium,724.18,Prepaid,No Contract,3204,0.3594,510
+113697,0.3411558577602641,High Risk,1,667.39,0.8104,High Value,1,P1 - High Risk + High Value,1,511,Medium,667.39,Prepaid,No Contract,3210,0.3582,511
+104020,0.3404609277525331,High Risk,1,613.85,0.7646,High Value,1,P1 - High Risk + High Value,1,512,Medium,612.84,Postpaid,Month-to-Month,3223,0.3556,512
+102569,0.3402829421508831,High Risk,1,1135.48,0.9552,High Value,1,P1 - High Risk + High Value,1,513,High,1135.43,Postpaid,Month-to-Month,3228,0.3546,513
+100232,0.3402100309215359,High Risk,1,786.05,0.8752,High Value,1,P1 - High Risk + High Value,1,514,Medium,786.0,Postpaid,Month-to-Month,3229,0.3544,514
+108456,0.3399793498715518,High Risk,1,706.93,0.834,High Value,1,P1 - High Risk + High Value,1,515,Medium,706.44,Prepaid,No Contract,3233,0.3536,515
+111782,0.3393144575036094,High Risk,1,625.16,0.7762,High Value,1,P1 - High Risk + High Value,1,516,Medium,623.53,Prepaid,No Contract,3245,0.3512,516
+100828,0.3387809732730704,High Risk,1,674.5,0.8148,High Value,1,P1 - High Risk + High Value,1,517,Medium,673.93,Prepaid,No Contract,3255,0.3492,517
+109724,0.3386219274937039,High Risk,1,793.05,0.8792,High Value,1,P1 - High Risk + High Value,1,518,Medium,792.85,Postpaid,Month-to-Month,3259,0.3484,518
+104599,0.3385852586750121,High Risk,1,619.33,0.7702,High Value,1,P1 - High Risk + High Value,1,519,Medium,613.65,Postpaid,1 Year,3260,0.3482,519
+116090,0.3383029363928405,High Risk,1,701.04,0.83,High Value,1,P1 - High Risk + High Value,1,520,Medium,700.34,Prepaid,No Contract,3268,0.3466,520
+119743,0.337966329161495,High Risk,1,828.61,0.8968,High Value,1,P1 - High Risk + High Value,1,521,High,828.27,Postpaid,2 Year,3277,0.3448,521
+102038,0.3378087602660082,High Risk,1,636.77,0.7862,High Value,1,P1 - High Risk + High Value,1,522,Medium,635.7,Prepaid,No Contract,3281,0.344,522
+124692,0.3377342316772581,High Risk,1,644.65,0.7942,High Value,1,P1 - High Risk + High Value,1,523,Medium,644.0,Prepaid,No Contract,3283,0.3436,523
+107132,0.3375247581877681,High Risk,1,651.66,0.7998,High Value,1,P1 - High Risk + High Value,1,524,Medium,650.98,Prepaid,No Contract,3289,0.3424,524
+108714,0.3375012601554586,High Risk,1,1268.19,0.9834,High Value,1,P1 - High Risk + High Value,1,525,High,1266.6,Postpaid,1 Year,3291,0.342,525
+122182,0.3374770648336996,High Risk,1,602.11,0.7528,High Value,1,P1 - High Risk + High Value,1,526,Medium,601.54,Prepaid,No Contract,3292,0.3418,526
+113990,0.3372784750361161,High Risk,1,684.06,0.8214,High Value,1,P1 - High Risk + High Value,1,527,Medium,683.4,Prepaid,No Contract,3294,0.3414,527
+103150,0.3372525663859629,High Risk,1,635.42,0.7854,High Value,1,P1 - High Risk + High Value,1,528,Medium,634.7,Prepaid,No Contract,3296,0.341,528
+110033,0.3372202221969524,High Risk,1,1319.07,0.9902,High Value,1,P1 - High Risk + High Value,1,529,High,1317.73,Postpaid,Month-to-Month,3297,0.3408,529
+120107,0.3370292196999414,High Risk,1,654.2,0.801,High Value,1,P1 - High Risk + High Value,1,530,Medium,652.79,Prepaid,No Contract,3301,0.34,530
+114650,0.3368159614518576,High Risk,1,761.99,0.8614,High Value,1,P1 - High Risk + High Value,1,531,Medium,761.51,Postpaid,1 Year,3307,0.3388,531
+107453,0.3364682507340825,High Risk,1,888.64,0.9234,High Value,1,P1 - High Risk + High Value,1,532,High,888.64,Postpaid,Month-to-Month,3313,0.3376,532
+123228,0.3362331691652713,High Risk,1,616.09,0.7664,High Value,1,P1 - High Risk + High Value,1,533,Medium,615.63,Prepaid,No Contract,3318,0.3366,533
+102795,0.3355476375430767,High Risk,1,649.2,0.7986,High Value,1,P1 - High Risk + High Value,1,534,Medium,648.58,Postpaid,1 Year,3330,0.3342,534
+124455,0.335367671709681,High Risk,1,608.37,0.7608,High Value,1,P1 - High Risk + High Value,1,535,Medium,607.6,Prepaid,No Contract,3336,0.333,535
+118973,0.3341118369686583,High Risk,1,1180.22,0.9648,High Value,1,P1 - High Risk + High Value,1,536,High,1178.65,Postpaid,Month-to-Month,3359,0.3284,536
+123811,0.3340449044131296,High Risk,1,774.8,0.8686,High Value,1,P1 - High Risk + High Value,1,537,Medium,773.53,Postpaid,Month-to-Month,3360,0.3282,537
+100144,0.333649594986236,High Risk,1,716.98,0.8394,High Value,1,P1 - High Risk + High Value,1,538,Medium,715.6,Postpaid,Month-to-Month,3366,0.327,538
+118951,0.3335500596420907,High Risk,1,1007.92,0.941,High Value,1,P1 - High Risk + High Value,1,539,High,991.39,Postpaid,Month-to-Month,3370,0.3262,539
+105061,0.3328622377945845,High Risk,1,795.1,0.88,High Value,1,P1 - High Risk + High Value,1,540,Medium,789.13,Postpaid,Month-to-Month,3383,0.3236,540
+101037,0.33269139308467,High Risk,1,666.42,0.8098,High Value,1,P1 - High Risk + High Value,1,541,Medium,665.36,Prepaid,No Contract,3386,0.323,541
+121825,0.3326164815223836,High Risk,1,616.43,0.7668,High Value,1,P1 - High Risk + High Value,1,542,Medium,616.04,Prepaid,No Contract,3388,0.3226,542
+105772,0.3324049973098573,High Risk,1,617.46,0.7684,High Value,1,P1 - High Risk + High Value,1,543,Medium,616.14,Prepaid,No Contract,3393,0.3216,543
+122677,0.3323085505052441,High Risk,1,821.38,0.8923,High Value,1,P1 - High Risk + High Value,1,544,High,820.49,Postpaid,Month-to-Month,3396,0.321,544
+119714,0.3321600335941654,High Risk,1,913.44,0.9298,High Value,1,P1 - High Risk + High Value,1,545,High,911.45,Postpaid,Month-to-Month,3398,0.3206,545
+115206,0.3321063243892578,High Risk,1,1058.64,0.946,High Value,1,P1 - High Risk + High Value,1,546,High,1047.13,Postpaid,Month-to-Month,3400,0.3202,546
+112575,0.3317267220453891,High Risk,1,1430.66,0.998,High Value,1,P1 - High Risk + High Value,1,547,High,1429.58,Postpaid,2 Year,3407,0.3188,547
+102813,0.331327908483426,High Risk,1,1232.31,0.9764,High Value,1,P1 - High Risk + High Value,1,548,High,1227.16,Postpaid,1 Year,3412,0.3178,548
+116597,0.3312652904593537,High Risk,1,1269.53,0.9838,High Value,1,P1 - High Risk + High Value,1,549,High,1269.53,Postpaid,1 Year,3414,0.3174,549
+110975,0.3311790666299045,High Risk,1,668.31,0.8108,High Value,1,P1 - High Risk + High Value,1,550,Medium,667.58,Prepaid,No Contract,3416,0.317,550
+116576,0.3310995209935043,High Risk,1,762.77,0.8624,High Value,1,P1 - High Risk + High Value,1,551,Medium,762.12,Prepaid,No Contract,3418,0.3166,551
+120839,0.3310811541123866,High Risk,1,611.38,0.763,High Value,1,P1 - High Risk + High Value,1,552,Medium,611.18,Prepaid,No Contract,3420,0.3162,552
+105809,0.3310681540293845,High Risk,1,615.72,0.766,High Value,1,P1 - High Risk + High Value,1,553,Medium,615.51,Prepaid,No Contract,3421,0.316,553
+120696,0.3306418650654242,High Risk,1,687.14,0.8232,High Value,1,P1 - High Risk + High Value,1,554,Medium,687.14,Postpaid,Month-to-Month,3427,0.3148,554
+104548,0.3306191352945227,High Risk,1,669.82,0.8122,High Value,1,P1 - High Risk + High Value,1,555,Medium,668.29,Prepaid,No Contract,3428,0.3146,555
+114716,0.3298548407567806,High Risk,1,637.86,0.787,High Value,1,P1 - High Risk + High Value,1,556,Medium,637.03,Prepaid,No Contract,3445,0.3112,556
+122400,0.3297800933935127,High Risk,1,653.83,0.8008,High Value,1,P1 - High Risk + High Value,1,557,Medium,653.83,Prepaid,No Contract,3446,0.311,557
+116156,0.3295960773702935,High Risk,1,680.5,0.818,High Value,1,P1 - High Risk + High Value,1,558,Medium,680.23,Postpaid,1 Year,3454,0.3094,558
+111069,0.3293635379431023,High Risk,1,625.14,0.776,High Value,1,P1 - High Risk + High Value,1,559,Medium,624.77,Prepaid,No Contract,3462,0.3078,559
+110120,0.329199948861834,High Risk,1,925.68,0.9338,High Value,1,P1 - High Risk + High Value,1,560,High,923.92,Postpaid,Month-to-Month,3465,0.3072,560
+107829,0.3287279730009088,High Risk,1,656.78,0.8032,High Value,1,P1 - High Risk + High Value,1,561,Medium,654.49,Prepaid,No Contract,3477,0.3048,561
+117564,0.3286071022199046,High Risk,1,712.21,0.8382,High Value,1,P1 - High Risk + High Value,1,562,Medium,712.21,Prepaid,No Contract,3481,0.304,562
+117658,0.3285031818212059,High Risk,1,842.56,0.9032,High Value,1,P1 - High Risk + High Value,1,563,High,839.8,Postpaid,Month-to-Month,3486,0.303,563
+102574,0.3281897501712527,High Risk,1,804.46,0.8848,High Value,1,P1 - High Risk + High Value,1,564,High,798.35,Postpaid,2 Year,3493,0.3016,564
+103542,0.3278375220141063,High Risk,1,677.45,0.8168,High Value,1,P1 - High Risk + High Value,1,565,Medium,677.45,Prepaid,No Contract,3503,0.2996,565
+112057,0.3269833016449897,High Risk,1,690.94,0.8256,High Value,1,P1 - High Risk + High Value,1,566,Medium,689.95,Postpaid,Month-to-Month,3519,0.2964,566
+113678,0.3267217442551097,High Risk,1,618.0,0.7688,High Value,1,P1 - High Risk + High Value,1,567,Medium,617.75,Prepaid,No Contract,3524,0.2954,567
+102150,0.3262206628510004,High Risk,1,1352.65,0.9928,High Value,1,P1 - High Risk + High Value,1,568,High,1352.28,Postpaid,Month-to-Month,3533,0.2936,568
+114813,0.3259048419250424,High Risk,1,673.74,0.8142,High Value,1,P1 - High Risk + High Value,1,569,Medium,673.11,Postpaid,1 Year,3540,0.2922,569
+102171,0.3257916308220269,High Risk,1,715.86,0.8388,High Value,1,P1 - High Risk + High Value,1,570,Medium,714.85,Prepaid,No Contract,3542,0.2918,570
+116600,0.3253005481978822,High Risk,1,638.53,0.7881,High Value,1,P1 - High Risk + High Value,1,571,Medium,638.13,Prepaid,No Contract,3547,0.2908,571
+109627,0.3251612721194915,High Risk,1,849.7,0.9078,High Value,1,P1 - High Risk + High Value,1,572,High,848.92,Postpaid,1 Year,3550,0.2902,572
+110939,0.3250712489462178,High Risk,1,823.96,0.8946,High Value,1,P1 - High Risk + High Value,1,573,High,814.55,Postpaid,1 Year,3552,0.2898,573
+117631,0.324885543407922,High Risk,1,848.54,0.9066,High Value,1,P1 - High Risk + High Value,1,574,High,847.75,Postpaid,1 Year,3553,0.2896,574
+112380,0.3248242146378831,High Risk,1,749.48,0.8558,High Value,1,P1 - High Risk + High Value,1,575,Medium,749.05,Postpaid,Month-to-Month,3555,0.2892,575
+111410,0.3245969603552741,High Risk,1,688.01,0.8238,High Value,1,P1 - High Risk + High Value,1,576,Medium,687.97,Prepaid,No Contract,3559,0.2884,576
+109413,0.3245573448842566,High Risk,1,711.67,0.8376,High Value,1,P1 - High Risk + High Value,1,577,Medium,710.26,Postpaid,Month-to-Month,3560,0.2882,577
+104030,0.3245055050178333,High Risk,1,843.92,0.9038,High Value,1,P1 - High Risk + High Value,1,578,High,843.92,Postpaid,Month-to-Month,3561,0.288,578
+122132,0.3245016006325376,High Risk,1,612.25,0.7632,High Value,1,P1 - High Risk + High Value,1,579,Medium,611.18,Prepaid,No Contract,3563,0.2876,579
+118514,0.3244417527366603,High Risk,1,631.41,0.7828,High Value,1,P1 - High Risk + High Value,1,580,Medium,630.91,Prepaid,No Contract,3567,0.2868,580
+107711,0.3237187600831467,High Risk,1,1276.8,0.985,High Value,1,P1 - High Risk + High Value,1,581,High,1276.8,Postpaid,Month-to-Month,3576,0.285,581
+123295,0.3233625081879608,High Risk,1,722.88,0.842,High Value,1,P1 - High Risk + High Value,1,582,Medium,722.07,Postpaid,1 Year,3586,0.283,582
+115192,0.3230395882179165,High Risk,1,728.35,0.846,High Value,1,P1 - High Risk + High Value,1,583,Medium,727.82,Prepaid,No Contract,3596,0.281,583
+115186,0.3230137596777253,High Risk,1,1180.08,0.9646,High Value,1,P1 - High Risk + High Value,1,584,High,1177.1,Postpaid,Month-to-Month,3597,0.2808,584
+103769,0.3227792965168437,High Risk,1,1208.89,0.9728,High Value,1,P1 - High Risk + High Value,1,585,High,1205.79,Postpaid,1 Year,3603,0.2796,585
+109702,0.3226903396375257,High Risk,1,774.55,0.868,High Value,1,P1 - High Risk + High Value,1,586,Medium,767.5,Postpaid,1 Year,3605,0.2792,586
+104034,0.3225203333832697,High Risk,1,866.03,0.915,High Value,1,P1 - High Risk + High Value,1,587,High,865.04,Postpaid,1 Year,3608,0.2786,587
+121767,0.3221608866594615,High Risk,1,671.2,0.8128,High Value,1,P1 - High Risk + High Value,1,588,Medium,666.42,Postpaid,Month-to-Month,3616,0.277,588
+123746,0.3220491142117807,High Risk,1,617.2,0.768,High Value,1,P1 - High Risk + High Value,1,589,Medium,616.18,Prepaid,No Contract,3619,0.2764,589
+113045,0.3220039562929259,High Risk,1,737.54,0.8502,High Value,1,P1 - High Risk + High Value,1,590,Medium,736.31,Postpaid,Month-to-Month,3621,0.276,590
+101033,0.3219103454633333,High Risk,1,1388.44,0.9956,High Value,1,P1 - High Risk + High Value,1,591,High,1387.77,Postpaid,Month-to-Month,3623,0.2756,591
+115294,0.321689869982405,High Risk,1,680.8,0.8188,High Value,1,P1 - High Risk + High Value,1,592,Medium,680.04,Prepaid,No Contract,3628,0.2746,592
+108671,0.3215220118354255,High Risk,1,1308.17,0.9884,High Value,1,P1 - High Risk + High Value,1,593,High,1307.17,Postpaid,Month-to-Month,3633,0.2736,593
+118348,0.3214811355643404,High Risk,1,631.82,0.7832,High Value,1,P1 - High Risk + High Value,1,594,Medium,631.36,Postpaid,1 Year,3635,0.2732,594
+123978,0.3212392832179652,High Risk,1,602.94,0.7536,High Value,1,P1 - High Risk + High Value,1,595,Medium,601.68,Prepaid,No Contract,3643,0.2716,595
+116983,0.3210568424804264,High Risk,1,660.4,0.8052,High Value,1,P1 - High Risk + High Value,1,596,Medium,659.48,Prepaid,No Contract,3647,0.2708,596
+120693,0.3207824343845177,High Risk,1,615.86,0.7662,High Value,1,P1 - High Risk + High Value,1,597,Medium,615.26,Prepaid,No Contract,3650,0.2702,597
+110234,0.3205815428694907,High Risk,1,1127.67,0.9546,High Value,1,P1 - High Risk + High Value,1,598,High,1127.67,Postpaid,Month-to-Month,3657,0.2688,598
+109972,0.3203223553489823,High Risk,1,671.25,0.813,High Value,1,P1 - High Risk + High Value,1,599,Medium,670.22,Prepaid,No Contract,3663,0.2676,599
+119591,0.3202696794145446,High Risk,1,1188.49,0.9676,High Value,1,P1 - High Risk + High Value,1,600,High,1187.9,Postpaid,1 Year,3664,0.2674,600
+113546,0.31988464915815,High Risk,1,797.44,0.881,High Value,1,P1 - High Risk + High Value,1,601,Medium,796.95,Postpaid,Month-to-Month,3674,0.2654,601
+120614,0.3197353249955404,High Risk,1,802.45,0.884,High Value,1,P1 - High Risk + High Value,1,602,High,801.63,Postpaid,1 Year,3678,0.2646,602
+110560,0.3191351956673491,High Risk,1,865.77,0.9148,High Value,1,P1 - High Risk + High Value,1,603,High,864.18,Postpaid,Month-to-Month,3690,0.2622,603
+110897,0.3183997093684024,High Risk,1,624.02,0.7744,High Value,1,P1 - High Risk + High Value,1,604,Medium,618.39,Postpaid,Month-to-Month,3705,0.2592,604
+121396,0.3183862772685538,High Risk,1,844.52,0.9048,High Value,1,P1 - High Risk + High Value,1,605,High,844.34,Postpaid,2 Year,3706,0.259,605
+109989,0.3182373875073653,High Risk,1,830.55,0.8976,High Value,1,P1 - High Risk + High Value,1,606,High,829.06,Postpaid,1 Year,3708,0.2586,606
+118226,0.3177957489356655,High Risk,1,787.84,0.8762,High Value,1,P1 - High Risk + High Value,1,607,Medium,786.03,Postpaid,1 Year,3717,0.2568,607
+112976,0.3177455728719861,High Risk,1,624.58,0.7752,High Value,1,P1 - High Risk + High Value,1,608,Medium,623.94,Prepaid,No Contract,3719,0.2564,608
+105342,0.3176649450421788,High Risk,1,648.4,0.7978,High Value,1,P1 - High Risk + High Value,1,609,Medium,648.4,Prepaid,No Contract,3722,0.2558,609
+117585,0.31763790526087,High Risk,1,619.19,0.77,High Value,1,P1 - High Risk + High Value,1,610,Medium,618.68,Prepaid,No Contract,3723,0.2556,610
+121027,0.3175577683765039,High Risk,1,776.18,0.8692,High Value,1,P1 - High Risk + High Value,1,611,Medium,773.22,Postpaid,Month-to-Month,3725,0.2552,611
+109030,0.3172774818727328,High Risk,1,1377.46,0.995,High Value,1,P1 - High Risk + High Value,1,612,High,1376.82,Postpaid,1 Year,3731,0.254,612
+101112,0.3171121017560404,High Risk,1,612.69,0.764,High Value,1,P1 - High Risk + High Value,1,613,Medium,611.69,Prepaid,No Contract,3735,0.2532,613
+103609,0.3164396652592913,High Risk,1,733.85,0.8478,High Value,1,P1 - High Risk + High Value,1,614,Medium,730.6,Postpaid,1 Year,3747,0.2508,614
+104900,0.316111337066766,High Risk,1,1272.17,0.9846,High Value,1,P1 - High Risk + High Value,1,615,High,1268.93,Postpaid,Month-to-Month,3756,0.249,615
+109587,0.3158915148452926,High Risk,1,626.41,0.7776,High Value,1,P1 - High Risk + High Value,1,616,Medium,625.92,Prepaid,No Contract,3760,0.2482,616
+107587,0.3158713634148316,High Risk,1,1037.76,0.9432,High Value,1,P1 - High Risk + High Value,1,617,High,1037.76,Postpaid,1 Year,3761,0.248,617
+106580,0.3156639629841527,High Risk,1,666.29,0.8093,High Value,1,P1 - High Risk + High Value,1,618,Medium,666.29,Prepaid,No Contract,3766,0.247,618
+105885,0.3155564264827462,High Risk,1,627.31,0.7786,High Value,1,P1 - High Risk + High Value,1,619,Medium,626.23,Prepaid,No Contract,3768,0.2466,619
+113469,0.3154484245733055,High Risk,1,619.39,0.7704,High Value,1,P1 - High Risk + High Value,1,620,Medium,619.39,Postpaid,1 Year,3771,0.246,620
+101805,0.3149529956560983,High Risk,1,702.52,0.8308,High Value,1,P1 - High Risk + High Value,1,621,Medium,698.63,Postpaid,Month-to-Month,3779,0.2444,621
+106862,0.314526168336796,High Risk,1,876.82,0.9188,High Value,1,P1 - High Risk + High Value,1,622,High,876.12,Postpaid,Month-to-Month,3783,0.2436,622
+113376,0.3145100672707638,High Risk,1,774.68,0.8684,High Value,1,P1 - High Risk + High Value,1,623,Medium,772.59,Prepaid,No Contract,3784,0.2434,623
+118403,0.3143549039690473,High Risk,1,868.34,0.9158,High Value,1,P1 - High Risk + High Value,1,624,High,868.34,Postpaid,Month-to-Month,3787,0.2428,624
+120557,0.314136553562488,High Risk,1,672.12,0.8134,High Value,1,P1 - High Risk + High Value,1,625,Medium,670.6,Postpaid,Month-to-Month,3794,0.2414,625
+101192,0.3138394609564731,High Risk,1,1255.83,0.9812,High Value,1,P1 - High Risk + High Value,1,626,High,1255.35,Postpaid,1 Year,3800,0.2402,626
+123911,0.3137634382957614,High Risk,1,854.82,0.9096,High Value,1,P1 - High Risk + High Value,1,627,High,852.94,Postpaid,Month-to-Month,3802,0.2398,627
+117007,0.3127438575219483,High Risk,1,758.27,0.8592,High Value,1,P1 - High Risk + High Value,1,628,Medium,756.94,Postpaid,Month-to-Month,3816,0.237,628
+111916,0.312407941385849,High Risk,1,752.75,0.8578,High Value,1,P1 - High Risk + High Value,1,629,Medium,750.37,Postpaid,Month-to-Month,3818,0.2366,629
+102995,0.3123054537937785,High Risk,1,616.42,0.7666,High Value,1,P1 - High Risk + High Value,1,630,Medium,616.07,Prepaid,No Contract,3821,0.236,630
+116121,0.3121633210232503,High Risk,1,625.47,0.7764,High Value,1,P1 - High Risk + High Value,1,631,Medium,625.21,Prepaid,No Contract,3827,0.2348,631
+100497,0.312145072642895,High Risk,1,661.17,0.806,High Value,1,P1 - High Risk + High Value,1,632,Medium,661.01,Prepaid,No Contract,3829,0.2344,632
+123649,0.3117765997519301,High Risk,1,932.85,0.9352,High Value,1,P1 - High Risk + High Value,1,633,High,932.42,Postpaid,1 Year,3833,0.2336,633
+119480,0.3117511329669266,High Risk,1,830.7,0.8978,High Value,1,P1 - High Risk + High Value,1,634,High,829.58,Postpaid,1 Year,3834,0.2334,634
+118710,0.3116322733885335,High Risk,1,657.63,0.8036,High Value,1,P1 - High Risk + High Value,1,635,Medium,657.44,Postpaid,Month-to-Month,3837,0.2328,635
+100975,0.311533238464002,High Risk,1,765.66,0.8632,High Value,1,P1 - High Risk + High Value,1,636,Medium,764.22,Postpaid,Month-to-Month,3840,0.2322,636
+103043,0.3112104406703641,High Risk,1,1205.6,0.972,High Value,1,P1 - High Risk + High Value,1,637,High,1204.35,Postpaid,1 Year,3844,0.2314,637
+117707,0.3111516323552591,High Risk,1,640.18,0.7902,High Value,1,P1 - High Risk + High Value,1,638,Medium,638.42,Prepaid,No Contract,3845,0.2312,638
+112186,0.3108538857237944,High Risk,1,762.54,0.862,High Value,1,P1 - High Risk + High Value,1,639,Medium,761.02,Postpaid,Month-to-Month,3849,0.2304,639
+107445,0.3106359049828234,High Risk,1,769.4,0.8658,High Value,1,P1 - High Risk + High Value,1,640,Medium,768.84,Postpaid,Month-to-Month,3852,0.2298,640
+108968,0.3104425363642658,High Risk,1,812.22,0.8876,High Value,1,P1 - High Risk + High Value,1,641,High,811.8,Postpaid,Month-to-Month,3856,0.229,641
+105540,0.3100622044537046,High Risk,1,621.72,0.7722,High Value,1,P1 - High Risk + High Value,1,642,Medium,620.31,Prepaid,No Contract,3860,0.2282,642
+120297,0.3097729156501365,High Risk,1,773.47,0.8672,High Value,1,P1 - High Risk + High Value,1,643,Medium,772.46,Postpaid,Month-to-Month,3864,0.2274,643
+120954,0.3095782584242416,High Risk,1,1199.86,0.9704,High Value,1,P1 - High Risk + High Value,1,644,High,1199.86,Postpaid,1 Year,3868,0.2266,644
+104369,0.309441546172941,High Risk,1,735.57,0.8484,High Value,1,P1 - High Risk + High Value,1,645,Medium,734.8,Postpaid,1 Year,3871,0.226,645
+123383,0.3089637182036946,High Risk,1,925.43,0.9336,High Value,1,P1 - High Risk + High Value,1,646,High,920.85,Postpaid,1 Year,3876,0.225,646
+116194,0.3088046475521363,High Risk,1,813.1,0.8886,High Value,1,P1 - High Risk + High Value,1,647,High,810.44,Postpaid,Month-to-Month,3878,0.2246,647
+107874,0.3084003421409283,High Risk,1,684.11,0.8216,High Value,1,P1 - High Risk + High Value,1,648,Medium,682.7,Prepaid,No Contract,3886,0.223,648
+110310,0.3079872408710951,High Risk,1,874.14,0.9182,High Value,1,P1 - High Risk + High Value,1,649,High,872.32,Postpaid,Month-to-Month,3888,0.2226,649
+114966,0.3074866951769557,High Risk,1,1208.74,0.9726,High Value,1,P1 - High Risk + High Value,1,650,High,1208.12,Postpaid,Month-to-Month,3892,0.2218,650
+115447,0.3074616584493206,High Risk,1,651.34,0.7996,High Value,1,P1 - High Risk + High Value,1,651,Medium,650.44,Postpaid,Month-to-Month,3893,0.2216,651
+112761,0.3073988636034276,High Risk,1,1423.16,0.9976,High Value,1,P1 - High Risk + High Value,1,652,High,1421.73,Postpaid,Month-to-Month,3896,0.221,652
+122943,0.3071543447609937,High Risk,1,740.35,0.8512,High Value,1,P1 - High Risk + High Value,1,653,Medium,738.13,Postpaid,Month-to-Month,3899,0.2204,653
+123231,0.3070645594179869,High Risk,1,720.41,0.8404,High Value,1,P1 - High Risk + High Value,1,654,Medium,719.6,Postpaid,1 Year,3901,0.22,654
+114582,0.3067056460072507,High Risk,1,904.3,0.9277,High Value,1,P1 - High Risk + High Value,1,655,High,902.15,Postpaid,Month-to-Month,3905,0.2192,655
+119035,0.3066684024218996,High Risk,1,629.93,0.781,High Value,1,P1 - High Risk + High Value,1,656,Medium,629.45,Prepaid,No Contract,3906,0.219,656
+103558,0.3063502224933407,High Risk,1,1013.1,0.9418,High Value,1,P1 - High Risk + High Value,1,657,High,1013.1,Postpaid,Month-to-Month,3909,0.2184,657
+113554,0.3063479266486709,High Risk,1,602.45,0.7532,High Value,1,P1 - High Risk + High Value,1,658,Medium,601.63,Prepaid,No Contract,3910,0.2182,658
+101845,0.306177771341025,High Risk,1,605.3,0.7564,High Value,1,P1 - High Risk + High Value,1,659,Medium,605.05,Postpaid,1 Year,3911,0.218,659
+119798,0.3061228582197015,High Risk,1,1530.33,1.0,High Value,1,P1 - High Risk + High Value,1,660,High,1528.82,Postpaid,Month-to-Month,3913,0.2176,660
+120452,0.3059436948204009,High Risk,1,826.64,0.8956,High Value,1,P1 - High Risk + High Value,1,661,High,823.79,Postpaid,1 Year,3920,0.2162,661
+112008,0.3056864970842047,High Risk,1,800.54,0.8828,High Value,1,P1 - High Risk + High Value,1,662,High,798.44,Postpaid,1 Year,3923,0.2156,662
+111624,0.3054046166901417,High Risk,1,783.03,0.8723,High Value,1,P1 - High Risk + High Value,1,663,Medium,782.78,Postpaid,1 Year,3925,0.2152,663
+111693,0.305289970781739,High Risk,1,1102.1,0.951,High Value,1,P1 - High Risk + High Value,1,664,High,1101.98,Postpaid,1 Year,3926,0.215,664
+104665,0.3050219843369284,High Risk,1,1186.19,0.9672,High Value,1,P1 - High Risk + High Value,1,665,High,1185.89,Postpaid,Month-to-Month,3928,0.2146,665
+105671,0.3041930140076491,High Risk,1,607.76,0.76,High Value,1,P1 - High Risk + High Value,1,666,Medium,607.19,Prepaid,No Contract,3941,0.212,666
+112399,0.3039864704569279,High Risk,1,872.79,0.9178,High Value,1,P1 - High Risk + High Value,1,667,High,864.46,Postpaid,Month-to-Month,3942,0.2118,667
+115095,0.3033759006558368,High Risk,1,966.39,0.9388,High Value,1,P1 - High Risk + High Value,1,668,High,964.42,Postpaid,Month-to-Month,3947,0.2108,668
+118697,0.3033077485480164,High Risk,1,1325.43,0.991,High Value,1,P1 - High Risk + High Value,1,669,High,1323.96,Postpaid,Month-to-Month,3948,0.2106,669
+106809,0.3032032669711397,High Risk,1,817.74,0.891,High Value,1,P1 - High Risk + High Value,1,670,High,817.65,Postpaid,Month-to-Month,3950,0.2102,670
+118078,0.3026574172087495,High Risk,1,757.76,0.859,High Value,1,P1 - High Risk + High Value,1,671,Medium,754.93,Postpaid,Month-to-Month,3953,0.2096,671
+116373,0.3024983043152633,High Risk,1,623.33,0.774,High Value,1,P1 - High Risk + High Value,1,672,Medium,622.49,Postpaid,2 Year,3954,0.2094,672
+100870,0.3023196556624262,High Risk,1,909.03,0.9292,High Value,1,P1 - High Risk + High Value,1,673,High,908.66,Postpaid,Month-to-Month,3959,0.2084,673
+104691,0.3018568433442645,High Risk,1,845.67,0.9056,High Value,1,P1 - High Risk + High Value,1,674,High,842.76,Postpaid,Month-to-Month,3964,0.2074,674
+104556,0.3017887680662184,High Risk,1,702.01,0.8304,High Value,1,P1 - High Risk + High Value,1,675,Medium,701.25,Prepaid,No Contract,3966,0.207,675
+105467,0.3010559864397369,High Risk,1,666.05,0.8088,High Value,1,P1 - High Risk + High Value,1,676,Medium,665.79,Postpaid,Month-to-Month,3974,0.2054,676
+113985,0.300691653162756,High Risk,1,813.58,0.8892,High Value,1,P1 - High Risk + High Value,1,677,High,811.6,Postpaid,Month-to-Month,3977,0.2048,677
+117244,0.3005857811544546,High Risk,1,605.12,0.7562,High Value,1,P1 - High Risk + High Value,1,678,Medium,601.56,Prepaid,No Contract,3978,0.2046,678
+110274,0.3004613526145714,High Risk,1,1368.37,0.9944,High Value,1,P1 - High Risk + High Value,1,679,High,1367.8,Postpaid,Month-to-Month,3979,0.2044,679
+102693,0.2998715257094266,High Risk,1,706.27,0.8332,High Value,1,P1 - High Risk + High Value,1,680,Medium,705.78,Postpaid,1 Year,3984,0.2034,680
+116122,0.2993742751939897,High Risk,1,744.13,0.8532,High Value,1,P1 - High Risk + High Value,1,681,Medium,741.91,Postpaid,Month-to-Month,3986,0.203,681
+101135,0.2989430290234977,High Risk,1,1270.97,0.9842,High Value,1,P1 - High Risk + High Value,1,682,High,1270.42,Postpaid,1 Year,3990,0.2022,682
+119468,0.2989398871948704,High Risk,1,928.25,0.9344,High Value,1,P1 - High Risk + High Value,1,683,High,927.93,Postpaid,2 Year,3991,0.202,683
+122459,0.2989047256027867,High Risk,1,710.57,0.8366,High Value,1,P1 - High Risk + High Value,1,684,Medium,710.34,Postpaid,Month-to-Month,3992,0.2018,684
+120006,0.2988896309493857,High Risk,1,839.37,0.901,High Value,1,P1 - High Risk + High Value,1,685,High,838.14,Postpaid,Month-to-Month,3993,0.2016,685
+118982,0.298878037284442,High Risk,1,978.62,0.9402,High Value,1,P1 - High Risk + High Value,1,686,High,975.96,Postpaid,1 Year,3994,0.2014,686
+113861,0.2988348177534187,High Risk,1,1429.17,0.9978,High Value,1,P1 - High Risk + High Value,1,687,High,1428.71,Postpaid,Month-to-Month,3995,0.2012,687
+100199,0.2985442331830951,High Risk,1,825.11,0.895,High Value,1,P1 - High Risk + High Value,1,688,High,822.02,Postpaid,Month-to-Month,3998,0.2006,688
+123038,0.2983604592165013,High Risk,1,745.76,0.854,High Value,1,P1 - High Risk + High Value,1,689,Medium,745.55,Postpaid,2 Year,4000,0.2002,689
+120260,0.2982172593071678,High Risk,1,700.36,0.8294,High Value,1,P1 - High Risk + High Value,1,690,Medium,698.13,Postpaid,Month-to-Month,4001,0.2,690
+119074,0.298007158775957,High Risk,1,848.78,0.9068,High Value,1,P1 - High Risk + High Value,1,691,High,848.09,Postpaid,1 Year,4003,0.1996,691
+115164,0.2978947789113683,High Risk,1,920.43,0.9322,High Value,1,P1 - High Risk + High Value,1,692,High,920.16,Postpaid,1 Year,4005,0.1992,692

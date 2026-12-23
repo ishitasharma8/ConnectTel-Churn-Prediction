@@ -1,0 +1,9 @@
+plan_type,priority_level,retention_priority,customers,average_churn_probability,average_arpu
+Postpaid,1,P1 - High Risk + High Value,361,0.3898132173849779,909.8397229916898
+Postpaid,2,P2 - High Risk + Standard Value,330,0.3977760877253809,498.5199090909091
+Postpaid,3,P3 - Lower Risk + High Value,543,0.23101886120213821,945.3147329650093
+Postpaid,4,P4 - Lower Risk + Standard Value,303,0.23281234524619865,501.153696369637
+Prepaid,1,P1 - High Risk + High Value,331,0.47155179430524913,648.1922960725076
+Prepaid,2,P2 - High Risk + Standard Value,2983,0.46728420193964937,326.8263694267516
+Prepaid,3,P3 - Lower Risk + High Value,15,0.26587891091808735,640.9686666666668
+Prepaid,4,P4 - Lower Risk + Standard Value,134,0.2702156938023784,326.540223880597
