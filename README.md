@@ -27,7 +27,10 @@ ConnectTel addresses four core questions:
 
 The dataset covers demographics, plans and contracts, tenure, billing, usage, network quality, complaints, digital engagement, payment behaviour, ARPU, Net Promoter Score (NPS) and service ratings.
 
-The original inputs are `data/raw/telecom_churn.csv` and `data/raw/Data Definition.xlsx`. Dataset redistribution rights must be verified independently. If the source data is not included in the public repository, obtain authorized copies and place them at these paths.
+The original dataset is not included in this repository because its redistribution permissions have not been verified and it may contain sensitive customer information.
+
+The repository contains the source code, analytical methodology, aggregate results and visualizations.Users must obtain an authorized copy of the dataset
+to reproduce the complete analytical workflow.
 
 ## Analytical Workflow
 
@@ -69,7 +72,8 @@ Recorded evaluation on the 5,000-customer comparison test cohort at a threshold 
 
 Sigmoid calibration reduced the Brier score from **0.2309 to 0.2252**, indicating an improvement in probability accuracy on the same evaluation cohort.
 
-![Tuned CatBoost confusion matrix](outputs/final_evaluation/tuned_catboost_confusion_matrix.png)
+<img width="832" height="720" alt="tuned_catboost_confusion_matrix" src="https://github.com/user-attachments/assets/d92bbfce-af14-49e6-81b5-65fc9bab5100" />
+
 
 ## Business Findings
 
@@ -90,7 +94,8 @@ Sigmoid calibration reduced the Brier score from **0.2309 to 0.2252**, indicatin
 
 The retention framework creates queues and action recommendations for human review. Suggested responses cover service quality, billing and payment, complaints, engagement and customer lifecycle needs. No automatic offers or customer contacts are executed.
 
-![Threshold analysis](outputs/threshold_analysis/threshold_metrics_curve.png)
+<img width="1280" height="880" alt="threshold_metrics_curve" src="https://github.com/user-attachments/assets/f4904527-6431-48a7-9746-7fa96b44b8ab" />
+
 
 ## Interactive Dashboard
 
@@ -120,7 +125,6 @@ It supports reviewing customer risk, exploring churn patterns, comparing thresho
 
 ```text
 ConnectTel-Churn/
-├── data/raw/                  # Source CSV and data dictionary (authorized local copies)
 ├── src/                       # Modular analytics and ML implementation
 ├── sql/                       # SQL workflows and audit queries
 ├── ui/
