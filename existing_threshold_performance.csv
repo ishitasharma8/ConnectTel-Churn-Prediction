@@ -1,2 +1,0 @@
-threshold,total_scored_customers,targeted_customers,contact_rate,actual_churners,true_positives,false_positives,true_negatives,false_negatives,precision,recall,specificity,f1,churn_capture_rate,false_contact_rate,average_targeted_churn_probability,total_targeted_arpu,average_targeted_arpu
-0.29766,5000,4005,0.801,2071,1841,2164,765,230,0.45967540574282145,0.888942539835828,0.2611812905428474,0.6059907834101381,0.888942539835828,0.5403245942571785,0.45492661641107723,1682438.42,420.08449937578024

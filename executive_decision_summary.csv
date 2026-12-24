@@ -1,7 +1,0 @@
-decision_area,business_question,result,business_use
-Silent churn,How many customers churn without complaint evidence?,4810.0,Identify customers who cannot be detected through complaint-based retention alone.
-Customer prioritization,How many customers are both high risk and high value?,692.0,Prioritize highest-value churn-risk customers for first retention attention.
-Revenue/value exposure,What share of scored ARPU is represented by P1 customers?,0.22616066163835197,Estimate how much commercial value is concentrated in the highest-priority queue.
-Operational targeting,How many customers are contacted at the current model threshold?,4005.0,Compare model targeting volume with actual retention-team capacity.
-Churn capture,What proportion of actual churners are captured at the current threshold?,0.888942539835828,Measure whether the current threshold provides sufficient early churn coverage.
-Retention efficiency,What proportion of targeted customers are actually churners?,0.4596754057428214,Measure how efficiently retention resources are being allocated.

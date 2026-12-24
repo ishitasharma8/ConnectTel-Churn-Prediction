@@ -1,0 +1,43 @@
+business_domain,feature,customer_group,customer_count,mean,median
+billing_payment,monthly_charges,Silent Churner,4810,446.65023700623703,368.84000000000003
+billing_payment,monthly_charges,Churner With Complaint,5547,446.6276708130522,371.7
+billing_payment,monthly_charges,Non-Churner,14643,495.94526668032506,404.85
+billing_payment,total_charges,Silent Churner,4810,24336.62011226611,18185.010000000002
+billing_payment,total_charges,Churner With Complaint,5547,24252.693648819186,18546.18
+billing_payment,total_charges,Non-Churner,14643,29309.468911425254,22679.17
+billing_payment,overage_charges,Silent Churner,4810,55.138388773388776,50.875
+billing_payment,overage_charges,Churner With Complaint,5547,54.366468361276375,50.23
+billing_payment,overage_charges,Non-Churner,14643,55.55188485965991,50.99
+billing_payment,late_payment_flag_3m,Silent Churner,4810,0.241995841995842,0.0
+billing_payment,late_payment_flag_3m,Churner With Complaint,5547,0.22570758968811971,0.0
+billing_payment,late_payment_flag_3m,Non-Churner,14643,0.17653486307450658,0.0
+billing_payment,avg_payment_delay_days,Silent Churner,4810,1.4624116424116425,0.8
+billing_payment,avg_payment_delay_days,Churner With Complaint,5547,1.3689021092482423,0.8
+billing_payment,avg_payment_delay_days,Non-Churner,14643,1.196216622276856,0.7
+service_qos,network_issues_3m,Silent Churner,4810,1.6158004158004158,1.0
+service_qos,network_issues_3m,Churner With Complaint,5547,1.5954570037858302,1.0
+service_qos,network_issues_3m,Non-Churner,14643,1.4037424025131462,1.0
+service_qos,dropped_call_rate,Silent Churner,4810,0.02052296539187863,0.01983548382400055
+service_qos,dropped_call_rate,Churner With Complaint,5547,0.020874106641677465,0.0202887369120936
+service_qos,dropped_call_rate,Non-Churner,14643,0.02062108157264757,0.0200743407464837
+service_qos,avg_data_speed_mbps,Silent Churner,4810,17.94487009949484,17.93862902115969
+service_qos,avg_data_speed_mbps,Churner With Complaint,5547,17.90955146485074,17.82298155619876
+service_qos,avg_data_speed_mbps,Non-Churner,14643,17.99740774396186,17.96588142949837
+engagement,call_center_interactions_3m,Silent Churner,4810,0.8012474012474012,1.0
+engagement,call_center_interactions_3m,Churner With Complaint,5547,1.4770146024878312,1.0
+engagement,call_center_interactions_3m,Non-Churner,14643,1.065287167930069,1.0
+engagement,app_logins_30d,Silent Churner,4810,8.064656964656965,8.0
+engagement,app_logins_30d,Churner With Complaint,5547,8.043807463493781,8.0
+engagement,app_logins_30d,Non-Churner,14643,7.989004985317217,8.0
+engagement,received_competitor_offer_flag,Silent Churner,4810,0.18752598752598754,0.0
+engagement,received_competitor_offer_flag,Churner With Complaint,5547,0.18929150892374255,0.0
+engagement,received_competitor_offer_flag,Non-Churner,14643,0.12517926654374104,0.0
+engagement,retention_offer_accepted_flag,Silent Churner,4810,0.10124740124740125,0.0
+engagement,retention_offer_accepted_flag,Churner With Complaint,5547,0.1014963043086353,0.0
+engagement,retention_offer_accepted_flag,Non-Churner,14643,0.09909171617837875,0.0
+customer_value,arpu,Silent Churner,4810,449.79386070686076,372.13
+customer_value,arpu,Churner With Complaint,5547,449.5593077339102,374.63
+customer_value,arpu,Non-Churner,14643,498.0015673017824,407.23
+tenure,tenure_months,Silent Churner,4810,57.37629937629938,57.0
+tenure,tenure_months,Churner With Complaint,5547,57.24211285379484,56.0
+tenure,tenure_months,Non-Churner,14643,62.161988663525236,63.0

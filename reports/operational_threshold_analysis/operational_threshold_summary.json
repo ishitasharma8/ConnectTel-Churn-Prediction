@@ -1,0 +1,38 @@
+{
+    "analysis": "ConnectTel Operational Threshold and Retention Capacity Analysis",
+    "total_scored_customers": 5000,
+    "total_actual_churners": 2071,
+    "existing_stage8_threshold": 0.29766,
+    "existing_threshold_performance": {
+        "threshold": 0.29766,
+        "total_scored_customers": 5000.0,
+        "targeted_customers": 4005.0,
+        "contact_rate": 0.801,
+        "actual_churners": 2071.0,
+        "true_positives": 1841.0,
+        "false_positives": 2164.0,
+        "true_negatives": 765.0,
+        "false_negatives": 230.0,
+        "precision": 0.45967540574282145,
+        "recall": 0.888942539835828,
+        "specificity": 0.2611812905428474,
+        "f1": 0.6059907834101381,
+        "churn_capture_rate": 0.888942539835828,
+        "false_contact_rate": 0.5403245942571785,
+        "average_targeted_churn_probability": 0.45492661641107723,
+        "total_targeted_arpu": 1682438.42,
+        "average_targeted_arpu": 420.08449937578024
+    },
+    "methodology": {
+        "threshold_generation": "Every unique churn_probability observed in the held-out scoring data",
+        "capacity_policy": "No retention capacity was assumed. The capacity lookup maps actual target counts to achievable probability thresholds.",
+        "selection_goal": "Allow ConnectTel to choose a probability threshold based on retention-team capacity while observing precision, recall, false contacts and ARPU exposure."
+    },
+    "outputs": {
+        "all_thresholds": "all_operational_thresholds.csv",
+        "capacity_lookup": "retention_capacity_lookup.csv",
+        "existing_threshold": "existing_threshold_performance.csv",
+        "operating_points": "recommended_operating_points.csv",
+        "existing_threshold_queue": "existing_threshold_retention_queue.csv"
+    }
+}

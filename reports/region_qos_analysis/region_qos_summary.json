@@ -1,0 +1,25 @@
+{
+    "analysis": "ConnectTel Region/Circle \u00d7 QoS Churn Analysis",
+    "total_customers": 25000,
+    "overall_churn_rate": 0.41428,
+    "region_columns_detected": [
+        "region_circle"
+    ],
+    "qos_columns_detected": [
+        "network_issues_3m",
+        "dropped_call_rate",
+        "avg_data_speed_mbps"
+    ],
+    "methodology": {
+        "region_measure": "Observed churn rate by real region/circle field",
+        "qos_measure": "Standardized difference between churners and non-churners inside each region",
+        "important_note": "QoS relationships are descriptive associations and not proof of causation."
+    },
+    "outputs": {
+        "region_summary": "region_churn_summary.csv",
+        "region_qos_drivers": "region_qos_churn_drivers.csv",
+        "top_qos_risk_regions": "top_qos_risk_regions.csv",
+        "detected_regions": "detected_region_columns.csv",
+        "detected_qos": "detected_qos_columns.csv"
+    }
+}

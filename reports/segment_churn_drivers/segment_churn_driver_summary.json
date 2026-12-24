@@ -1,0 +1,58 @@
+{
+    "analysis": "ConnectTel Segment-Level Churn Driver Analysis",
+    "total_customers": 25000,
+    "overall_churn_rate": 0.41428,
+    "segment_columns_detected": [
+        "gender",
+        "region_circle",
+        "connection_type",
+        "plan_type",
+        "contract_type",
+        "base_plan_category",
+        "is_family_plan",
+        "segment_value"
+    ],
+    "numeric_driver_columns_detected": [
+        "age",
+        "tenure_months",
+        "monthly_charges",
+        "total_charges",
+        "avg_data_gb_month",
+        "avg_voice_mins_month",
+        "sms_count_month",
+        "overage_charges",
+        "is_family_plan",
+        "is_multi_service",
+        "network_issues_3m",
+        "dropped_call_rate",
+        "avg_data_speed_mbps",
+        "num_complaints_3m",
+        "num_complaints_12m",
+        "call_center_interactions_3m",
+        "last_complaint_resolution_days",
+        "app_logins_30d",
+        "selfcare_transactions_30d",
+        "auto_pay_enrolled",
+        "late_payment_flag_3m",
+        "avg_payment_delay_days",
+        "arpu",
+        "nps_score",
+        "service_rating_last_6m",
+        "received_competitor_offer_flag",
+        "retention_offer_accepted_flag"
+    ],
+    "methodology": {
+        "segment_churn_measure": "Observed churn rate",
+        "driver_measure": "Standardized mean difference between churners and non-churners within each segment",
+        "ranking": "Absolute standardized effect descending",
+        "interpretation_warning": "Driver analysis identifies association/separation and must not be interpreted as proof of causation."
+    },
+    "outputs": {
+        "segment_churn_rates": "segment_churn_rates.csv",
+        "all_segment_drivers": "all_segment_churn_drivers.csv",
+        "top_segment_drivers": "top_segment_churn_drivers.csv",
+        "business_driver_summary": "segment_business_driver_summary.csv",
+        "detected_segments": "detected_segment_columns.csv",
+        "detected_drivers": "detected_driver_columns.csv"
+    }
+}

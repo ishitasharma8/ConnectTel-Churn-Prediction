@@ -1,9 +1,0 @@
-business_requirement,evidence_file,exists,status,business_status
-Identify customers likely to churn,E:\RWS P\Capstone Project\ConnectTel-Churn\outputs\customer_scoring\heldout_customer_churn_scores.csv,True,PASS,Covered by churn probability scoring
-Identify silent churners,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\silent_churn_analysis\silent_churn_customers.csv,True,PASS,Covered by silent churn analysis
-Prioritize high-value churn-risk customers,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\customer_prioritization\p1_high_risk_high_value_customers.csv,True,PASS,Covered by P1 retention queue
-Understand churn drivers by customer segment,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\segment_churn_drivers\top_segment_churn_drivers.csv,True,PASS,Covered by segment driver analysis
-Assess QoS-related churn by region/circle,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\region_qos_analysis\top_qos_risk_regions.csv,True,PASS,Covered by region/QoS analysis
-Choose retention threshold based on operations,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\operational_threshold_analysis\retention_capacity_lookup.csv,True,PASS,Covered by capacity/threshold analysis
-Provide targeted retention recommendations,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\retention_actions\segment_retention_recommendations.csv,True,PASS,Covered by driver-to-action mapping
-Provide consolidated business summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\final_business_summary\executive_decision_summary.csv,True,PASS,Covered by final business summary

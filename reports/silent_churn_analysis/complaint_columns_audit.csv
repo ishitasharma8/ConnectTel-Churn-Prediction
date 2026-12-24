@@ -1,0 +1,4 @@
+complaint_column,status
+num_complaints_3m,used
+num_complaints_12m,used
+last_complaint_resolution_days,used

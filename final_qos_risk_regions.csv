@@ -1,6 +1,0 @@
-region_column,region_value,qos_feature,churn_rate,absolute_effect,direction,qos_signal_strength
-region_circle,North,network_issues_3m,0.4097951914514692,0.1930614907385166,Higher among churners,Very small separation
-region_circle,East,network_issues_3m,0.4159021406727828,0.1870795348650994,Higher among churners,Very small separation
-region_circle,West,network_issues_3m,0.4155465949820788,0.1799149945519227,Higher among churners,Very small separation
-region_circle,Metro,network_issues_3m,0.4216891755694416,0.1546646571704908,Higher among churners,Very small separation
-region_circle,South,network_issues_3m,0.4096989966555184,0.1183709212517522,Higher among churners,Very small separation

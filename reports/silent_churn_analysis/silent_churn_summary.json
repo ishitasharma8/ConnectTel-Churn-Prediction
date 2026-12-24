@@ -1,0 +1,40 @@
+{
+    "analysis": "ConnectTel Silent Churn Analysis",
+    "metadata": {
+        "target_column": "is_churn",
+        "identifier_column": "customer_id",
+        "complaint_columns_used": [
+            "num_complaints_3m",
+            "num_complaints_12m",
+            "last_complaint_resolution_days"
+        ],
+        "complaint_columns_ignored": [],
+        "silent_churn_definition": "is_churn = 1 AND total usable complaint evidence = 0"
+    },
+    "summary": {
+        "total_customers": 25000,
+        "total_churners": 10357,
+        "total_non_churners": 14643,
+        "silent_churners": 4810,
+        "churners_with_complaints": 5547,
+        "overall_churn_rate": 0.41428,
+        "silent_churn_rate_customer_base": 0.1924,
+        "silent_share_of_all_churners": 0.46442019889929514,
+        "complaint_churn_share_of_all_churners": 0.5355798011007048
+    },
+    "high_value_analysis": {
+        "value_analysis_available": true,
+        "value_column_used": "arpu",
+        "high_value_definition": "Customer value >= dataset 75th percentile",
+        "high_value_threshold": 604.4025,
+        "high_value_silent_churners": 1053
+    },
+    "outputs": {
+        "silent_churn_customers": "silent_churn_customers.csv",
+        "numeric_profile": "silent_churn_numeric_profile.csv",
+        "segment_profile": "silent_churn_segment_profile.csv",
+        "business_domain_profile": "silent_churn_business_domain_profile.csv",
+        "complaint_columns_audit": "complaint_columns_audit.csv",
+        "high_value_silent_churners": "high_value_silent_churners.csv"
+    }
+}

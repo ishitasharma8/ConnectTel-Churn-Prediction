@@ -1,0 +1,51 @@
+{
+    "analysis": "High-Risk \u00d7 High-Value Customer Prioritization",
+    "risk_definition": {
+        "probability_column": "churn_probability",
+        "threshold": 0.29766,
+        "threshold_source": "Existing Stage 8 provisional F1-maximizing threshold from out-of-fold model probabilities",
+        "important_note": "This remains a provisional model threshold until ConnectTel provides retention capacity/cost constraints."
+    },
+    "value_definition": {
+        "value_column": "arpu",
+        "method": "Actual scored-customer ARPU distribution",
+        "high_value_percentile": 0.75,
+        "high_value_threshold": 598.2275,
+        "definition": "High Value = ARPU greater than or equal to the scored population 75th percentile"
+    },
+    "customer_counts": {
+        "total_scored_customers": 5000,
+        "high_risk_customers": 4005,
+        "high_value_customers": 1250,
+        "p1_high_risk_high_value": 692,
+        "p2_high_risk_standard_value": 3313,
+        "p3_lower_risk_high_value": 558,
+        "p4_lower_risk_standard_value": 437
+    },
+    "value_exposure": {
+        "total_arpu": 2400964.81,
+        "high_risk_customer_arpu": 1682438.42,
+        "p1_customer_arpu": 543003.79,
+        "p1_share_of_total_arpu": 0.22616066163835197
+    },
+    "priority_logic": {
+        "P1": "High Risk + High Value",
+        "P2": "High Risk + Standard Value",
+        "P3": "Lower Risk + High Value",
+        "P4": "Lower Risk + Standard Value"
+    },
+    "ranking_logic": [
+        "Priority level ascending",
+        "Churn probability descending",
+        "ARPU descending",
+        "customer_id ascending for deterministic tie-breaking"
+    ],
+    "outputs": {
+        "all_customers": "customer_retention_priorities.csv",
+        "p1_retention_queue": "p1_high_risk_high_value_customers.csv",
+        "priority_summary": "retention_priority_summary.csv",
+        "plan_summary": "retention_priority_by_plan.csv",
+        "contract_summary": "retention_priority_by_contract.csv",
+        "existing_value_segment_summary": "retention_priority_by_existing_value_segment.csv"
+    }
+}

@@ -1,0 +1,16 @@
+requirement,file,exists,not_empty,status,details
+Problem 1 - Silent churn summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\silent_churn_analysis\silent_churn_summary.json,True,True,PASS,JSON exists and contains data.
+Problem 1 - Silent churn customers,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\silent_churn_analysis\silent_churn_customers.csv,True,True,PASS,CSV valid: 4810 rows x 37 columns.
+Problem 2 - Customer prioritization summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\customer_prioritization\customer_prioritization_summary.json,True,True,PASS,JSON exists and contains data.
+Problem 2 - P1 High Risk + High Value queue,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\customer_prioritization\p1_high_risk_high_value_customers.csv,True,True,PASS,CSV valid: 692 rows x 18 columns.
+Problem 3 - Segment churn rates,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\segment_churn_drivers\segment_churn_rates.csv,True,True,PASS,CSV valid: 28 rows x 7 columns.
+Problem 3 - Top segment churn drivers,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\segment_churn_drivers\top_segment_churn_drivers.csv,True,True,PASS,CSV valid: 140 rows x 18 columns.
+Problem 4 - Region churn summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\region_qos_analysis\region_churn_summary.csv,True,True,PASS,CSV valid: 5 rows x 7 columns.
+Problem 4 - Top QoS risk regions,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\region_qos_analysis\top_qos_risk_regions.csv,True,True,PASS,CSV valid: 5 rows x 15 columns.
+Problem 5 - Existing threshold performance,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\operational_threshold_analysis\existing_threshold_performance.csv,True,True,PASS,CSV valid: 1 rows x 18 columns.
+Problem 5 - Retention capacity lookup,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\operational_threshold_analysis\retention_capacity_lookup.csv,True,True,PASS,CSV valid: 5000 rows x 19 columns.
+Problem 6 - Primary retention action by segment,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\retention_actions\primary_retention_action_by_segment.csv,True,True,PASS,CSV valid: 28 rows x 13 columns.
+Problem 6 - Segment retention recommendations,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\retention_actions\segment_retention_recommendations.csv,True,True,PASS,CSV valid: 140 rows x 14 columns.
+Problem 7 - Executive decision summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\final_business_summary\executive_decision_summary.csv,True,True,PASS,CSV valid: 6 rows x 4 columns.
+Problem 7 - Final retention strategy,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\final_business_summary\final_retention_strategy.csv,True,True,PASS,CSV valid: 28 rows x 12 columns.
+Problem 7 - Final business summary,E:\RWS P\Capstone Project\ConnectTel-Churn\reports\final_business_summary\final_business_summary.json,True,True,PASS,JSON exists and contains data.

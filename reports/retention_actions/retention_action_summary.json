@@ -1,0 +1,32 @@
+{
+    "analysis": "ConnectTel Driver to Retention Action Mapping",
+    "source": "Problem 3 - top_segment_churn_drivers.csv",
+    "total_driver_records": 140,
+    "segments_analyzed": 28,
+    "business_domains_found": [
+        "Billing & Payment",
+        "Complaint / Service",
+        "Customer Value",
+        "Engagement",
+        "Other",
+        "Service / QoS",
+        "Tenure / Lifecycle"
+    ],
+    "priority_counts": {
+        "Priority 3": 104,
+        "Priority 2": 36
+    },
+    "priority_logic": {
+        "Priority 1": "Rank 1 driver with moderate or large segment separation",
+        "Priority 2": "Top 3 driver with at least small segment separation",
+        "Priority 3": "Remaining supporting driver findings"
+    },
+    "interpretation_warning": "Retention actions are mapped from observed driver associations. The analysis does not claim that any feature is proven to cause churn.",
+    "outputs": {
+        "all_actions": "all_driver_retention_actions.csv",
+        "segment_recommendations": "segment_retention_recommendations.csv",
+        "primary_segment_action": "primary_retention_action_by_segment.csv",
+        "business_team_summary": "retention_actions_by_business_team.csv",
+        "domain_summary": "retention_action_domain_summary.csv"
+    }
+}

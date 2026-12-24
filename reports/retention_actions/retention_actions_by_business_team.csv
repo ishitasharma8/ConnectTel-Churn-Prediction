@@ -1,0 +1,14 @@
+business_team,intervention_type,action_priority,recommended_actions,affected_segments
+Customer Experience & Analytics,Analyst review,Priority 2,13,12
+Billing / Customer Experience,Billing and payment intervention,Priority 2,12,10
+Marketing & Customer Engagement,Engagement recovery,Priority 2,4,4
+Customer Experience & Retention,Complaint-resolution intervention,Priority 2,3,2
+Network Operations & QoS,Service-quality intervention,Priority 2,3,3
+Finance / Retention / Marketing,Value-protection intervention,Priority 2,1,1
+Customer Experience & Analytics,Analyst review,Priority 3,33,23
+Customer Experience & Retention,Complaint-resolution intervention,Priority 3,20,15
+Billing / Customer Experience,Billing and payment intervention,Priority 3,19,16
+Marketing & Customer Engagement,Engagement recovery,Priority 3,11,11
+Network Operations & QoS,Service-quality intervention,Priority 3,11,11
+Finance / Retention / Marketing,Value-protection intervention,Priority 3,8,8
+Customer Experience & Loyalty,Lifecycle retention,Priority 3,2,2

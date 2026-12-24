@@ -1,0 +1,9 @@
+segment_value,priority_level,retention_priority,customers,average_churn_probability,average_arpu
+High,1,P1 - High Risk + High Value,218,0.3843208632023759,1034.1735779816513
+High,3,P3 - Lower Risk + High Value,369,0.22954005651556883,1045.1161246612467
+Low,2,P2 - High Risk + Standard Value,2453,0.4684194763677971,287.0918304117407
+Low,4,P4 - Lower Risk + Standard Value,116,0.2684146518275631,296.36551724137934
+Medium,1,P1 - High Risk + High Value,474,0.44941828525927546,669.9450421940928
+Medium,2,P2 - High Risk + Standard Value,860,0.4373743114013296,506.04461627906977
+Medium,3,P3 - Lower Risk + High Value,189,0.23667272191686486,726.3099470899471
+Medium,4,P4 - Lower Risk + Standard Value,321,0.2355605731062915,502.26654205607474
